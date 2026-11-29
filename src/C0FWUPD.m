@@ -87,6 +87,7 @@ wsUpdatePatient(ARGS,BODY,RESULT) ; POST /updatepatient
  ; POPIDX for this DFN only. Same reason as C0FWADD: do not call
  ; INDEX^C0XIDX here; it rewrites the whole graph.
  I RDFN'="",$L($T(ENRICH^C0XIDX)) D ENRICH^C0XIDX(IEN,ROOT,+RDFN)
+ I $L($T(NOTE^C0FWARR)) D NOTE^C0FWARR(ROOT,"update",IEN,RDFN,LASTRIEN+1,LASTRIEN+CNT)
  K C0FWBUNDLE
  N C0FWJE D ENC^C0FHIRBU(.RETURN,.RESULT,.C0FWJE)
  Q 1

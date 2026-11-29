@@ -92,6 +92,7 @@ ADDJSON(ARGS,GR1,RETURN) ; ingest decoded Bundle array GR1 into fhir-intake (+ o
  ; POPIDX for this DFN only. ENRICH, not INDEX^C0XIDX (that also
  ; rewrites the whole graph through INDEX^C0FWIDX).
  I RDFN>0,$L($T(ENRICH^C0XIDX)) D ENRICH^C0XIDX(IEN,ROOT,RDFN)
+ I $L($T(NOTE^C0FWARR)) D NOTE^C0FWARR(ROOT,"add",IEN,RDFN,1,LASTRIEN)
  K C0FWBUNDLE,GR
  Q
  ;

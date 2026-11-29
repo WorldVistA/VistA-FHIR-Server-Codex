@@ -53,6 +53,7 @@ WRITE(RETURN,DFN,ICN,BROOT,LOAD,RETG,REQID) ; $$ - file a clinical write bundle
  I CNT<1 D ERRO(.RETURN,"VALIDATION","No fileable entries in bundle (Patient resources are ignored on existing rows)") Q 0
  ; -- record the requestId only after a successful append
  I $G(REQID)'="" S @ROOT@("writeReq",REQID)="dfn="_DFN_";ien="_IEN_";entries="_(LASTRIEN+1)_"-"_(LASTRIEN+CNT)_";at="_$H
+ I $L($T(NOTE^C0FWARR)) D NOTE^C0FWARR(ROOT,"write",IEN,DFN,LASTRIEN+1,LASTRIEN+CNT)
  ; -- same downstream sequence as C0FWUPD
  S BUNDLE=$$BUNDLE^C0FWIDX($NA(@ROOT@(IEN)))
  S ARGS("bundle")=BUNDLE
