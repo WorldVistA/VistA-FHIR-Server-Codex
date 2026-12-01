@@ -26,6 +26,7 @@ EN ; Register (or refresh) routes - idempotent for same method+pattern
  . DO addService^%webutils("POST","rehmp","WSREHMP^C0RGWEB","","","",.PARAMS)
  IF $T(REGTFHIR^C0FHIR)'="" DO REGTFHIR^C0FHIR
  IF $T(WEB^C0FHIRWS)'="" DO addService^%webutils("GET","fhir","WEB^C0FHIRWS")
+ IF $L($T(REG^C0AWEB)) DO REG^C0AWEB
  IF $T(WS^C0FWCAC)'="" DO
  . IF $T(deleteService^%webutils)'="" DO
  . . DO deleteService^%webutils("GET","fhir/{resource}")

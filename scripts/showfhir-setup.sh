@@ -322,7 +322,7 @@ ${DOMAIN} {
 	redir /filesystem/c0x/ /c0x/ 308
 	redir /filesystem/c0x/index.html /c0x/ 308
 
-	@m_api path /c0x* /fhir* /altfhir* /rehmp* /vpr* /filesystem* /tfhir* /showfhir* /tiustats* /tiuvpatients* /addpatient* /updatepatient* /aiconsult* /loadstatus* /gtree* /global* /graph* /writebacksaves* /problemselection* /ping*
+	@m_api path /c0x* /fhir* /smart* /altfhir* /rehmp* /vpr* /filesystem* /tfhir* /showfhir* /tiustats* /tiuvpatients* /addpatient* /updatepatient* /aiconsult* /loadstatus* /gtree* /global* /graph* /writebacksaves* /problemselection* /ping*
 
 	handle @m_api {
 		reverse_proxy 127.0.0.1:9080 {
