@@ -1,0 +1,2540 @@
+
+VEHU>
+
+VEHU>
+	 .I +$$VERSION^%ZOSV'>2010 S %=$ZUTIL(68,40,1)
+	                                ^-----
+		At column 33, line 125, source module /home/vehu/r/_ZISUTL.m
+%YDB-E-INVFCN, Invalid function name
+	 . S (%,%1)=$ZGETDVI($I,"TT_ACCPORNAM")
+	             ^-----
+		At column 14, line 48, source module /home/vehu/r/_ZIS4.m
+%YDB-E-INVFCN, Invalid function name
+[5i[6w[4i[?5i[?3h[6w
+
+                                             V. A.  C R O S S  R E F E R E N C E R  7.3
+                                               [5/5/2016 VA Standards & Conventions]
+                                             UCI: VAH CPU: ROU    Dec 04, 2026@05:07:09
+
+Routine: 
+C0FA1C    
+Current total of 1 routine.
+
+Routine: 
+C0FDM     
+Current total of 2 routines.
+
+Routine: 
+C0FHIR    
+Current total of 3 routines.
+
+Routine: 
+C0FHIRBU  
+Current total of 4 routines.
+
+Routine: 
+C0FHIRD   
+Current total of 5 routines.
+
+Routine: 
+C0FHIRGF  
+Current total of 6 routines.
+
+Routine: 
+C0FHIRL   
+Current total of 7 routines.
+
+Routine: 
+C0FHIRLG  
+Current total of 8 routines.
+
+Routine: 
+C0FHIRM   
+Current total of 9 routines.
+
+Routine: 
+C0FHIRP   
+Current total of 10 routines.
+
+Routine: 
+C0FHIRQ   
+Current total of 11 routines.
+
+Routine: 
+C0FHIRR   
+Current total of 12 routines.
+
+Routine: 
+C0FHIRSE  
+Current total of 13 routines.
+
+Routine: 
+C0FHIRWS  
+Current total of 14 routines.
+
+Routine: 
+C0FMAM    
+Current total of 15 routines.
+
+Routine: 
+C0FPOP    
+Current total of 16 routines.
+
+Routine: 
+C0FPSL    
+Current total of 17 routines.
+
+Routine: 
+C0FQRPT   
+Current total of 18 routines.
+
+Routine: 
+C0FQUAL   
+Current total of 19 routines.
+
+Routine: 
+C0FR69    
+Current total of 20 routines.
+
+Routine: 
+C0FR69X   
+Current total of 21 routines.
+
+Routine: 
+C0FRABOOT 
+Current total of 22 routines.
+
+Routine: 
+C0FTIUST  
+Current total of 23 routines.
+
+Routine: 
+C0FWADD   
+Current total of 24 routines.
+
+Routine: 
+C0FWAIC   
+Current total of 25 routines.
+
+Routine: 
+C0FWAIR   
+Current total of 26 routines.
+
+Routine: 
+C0FWAIS   
+Current total of 27 routines.
+
+Routine: 
+C0FWALG   
+Current total of 28 routines.
+
+Routine: 
+C0FWAPT   
+Current total of 29 routines.
+
+Routine: 
+C0FWARR   
+Current total of 30 routines.
+
+Routine: 
+C0FWBULK  
+Current total of 31 routines.
+
+Routine: 
+C0FWCAC   
+Current total of 32 routines.
+
+Routine: 
+C0FWCON   
+Current total of 33 routines.
+
+Routine: 
+C0FWCP    
+Current total of 34 routines.
+
+Routine: 
+C0FWCTX   
+Current total of 35 routines.
+
+Routine: 
+C0FWDOM   
+Current total of 36 routines.
+
+Routine: 
+C0FWENC   
+Current total of 37 routines.
+
+Routine: 
+C0FWFUTL  
+Current total of 38 routines.
+
+Routine: 
+C0FWGRT   
+Current total of 39 routines.
+
+Routine: 
+C0FWHSYN  
+Current total of 40 routines.
+
+Routine: 
+C0FWIDX   
+Current total of 41 routines.
+
+Routine: 
+C0FWIMM   
+Current total of 42 routines.
+
+Routine: 
+C0FWLAB   
+Current total of 43 routines.
+
+Routine: 
+C0FWLNK   
+Current total of 44 routines.
+
+Routine: 
+C0FWMED   
+Current total of 45 routines.
+
+Routine: 
+C0FWOS    
+Current total of 46 routines.
+
+Routine: 
+C0FWPOL   
+Current total of 47 routines.
+
+Routine: 
+C0FWPRC   
+Current total of 48 routines.
+
+Routine: 
+C0FWSMOK  
+Current total of 49 routines.
+
+Routine: 
+C0FWSR    
+Current total of 50 routines.
+
+Routine: 
+C0FWSTAT  
+Current total of 51 routines.
+
+Routine: 
+C0FWTIU   
+Current total of 52 routines.
+
+Routine: 
+C0FWUPD   
+Current total of 53 routines.
+
+Routine: 
+C0FWVIT   
+Current total of 54 routines.
+
+Routine: 
+C0FWVITR  
+Current total of 55 routines.
+
+Routine: 
+C0FWWBS   
+Current total of 56 routines.
+
+Routine: 
+C0FWWRT   
+Current total of 57 routines.
+
+Routine: 
+C0RGAPI   
+Current total of 58 routines.
+
+Routine: 
+C0RGAUTH  
+Current total of 59 routines.
+
+Routine: 
+C0RGBNC   
+Current total of 60 routines.
+
+Routine: 
+C0RGCTX   
+Current total of 61 routines.
+
+Routine: 
+C0RGFENC  
+Current total of 62 routines.
+
+Routine: 
+C0RGFENCT 
+Current total of 63 routines.
+
+Routine: 
+C0RGFHB   
+Current total of 64 routines.
+
+Routine: 
+C0RGFUZZ  
+Current total of 65 routines.
+
+Routine: 
+C0RGHLT   
+Current total of 66 routines.
+
+Routine: 
+C0RGHTTP  
+Current total of 67 routines.
+
+Routine: 
+C0RGJSNE  
+Current total of 68 routines.
+
+Routine: 
+C0RGORD   
+Current total of 69 routines.
+
+Routine: 
+C0RGPAR   
+Current total of 70 routines.
+
+Routine: 
+C0RGPAT   
+Current total of 71 routines.
+
+Routine: 
+C0RGREQ   
+Current total of 72 routines.
+
+Routine: 
+C0RGRES   
+Current total of 73 routines.
+
+Routine: 
+C0RGSE    
+Current total of 74 routines.
+
+Routine: 
+C0RGTER   
+Current total of 75 routines.
+
+Routine: 
+C0RGUGT   
+Current total of 76 routines.
+
+Routine: 
+C0RGUST   
+Current total of 77 routines.
+
+Routine: 
+C0RGVER   
+Current total of 78 routines.
+
+Routine: 
+C0RGWBS   
+Current total of 79 routines.
+
+Routine: 
+C0RGWEB   
+Current total of 80 routines.
+
+Routine: 
+C0RGWRT   
+Current total of 81 routines.
+
+Routine: 
+C0RGZYEN  
+Current total of 82 routines.
+
+Routine: 
+C0RGZYFX  
+Current total of 83 routines.
+
+Routine: 
+C0TSWS    
+Current total of 84 routines.
+
+Routine: 
+C0TSWSU   
+Current total of 85 routines.
+
+Routine: 
+SYNAUDIT  
+Current total of 86 routines.
+
+Routine: 
+SYNBSTS1  
+Current total of 87 routines.
+
+Routine: 
+SYNCSV    
+Current total of 88 routines.
+
+Routine: 
+SYNDHP61  
+Current total of 89 routines.
+
+Routine: 
+SYNDHP62  
+Current total of 90 routines.
+
+Routine: 
+SYNDHP63  
+Current total of 91 routines.
+
+Routine: 
+SYNDHP65  
+Current total of 92 routines.
+
+Routine: 
+SYNDHP69  
+Current total of 93 routines.
+
+Routine: 
+SYNDHP91  
+Current total of 94 routines.
+
+Routine: 
+SYNDHPMP  
+Current total of 95 routines.
+
+Routine: 
+SYNFALG   
+Current total of 96 routines.
+
+Routine: 
+SYNFALG2  
+Current total of 97 routines.
+
+Routine: 
+SYNFAPT   
+Current total of 98 routines.
+
+Routine: 
+SYNFCP    
+Current total of 99 routines.
+
+Routine: 
+SYNFENC   
+Current total of 100 routines.
+
+Routine: 
+SYNFGR    
+Current total of 101 routines.
+
+Routine: 
+SYNFHF    
+Current total of 102 routines.
+
+Routine: 
+SYNFHIR   
+Current total of 103 routines.
+
+Routine: 
+SYNFHIR2  
+Current total of 104 routines.
+
+Routine: 
+SYNFHIRU  
+Current total of 105 routines.
+
+Routine: 
+SYNFIMM   
+Current total of 106 routines.
+
+Routine: 
+SYNFLAB   
+Current total of 107 routines.
+
+Routine: 
+SYNFMED   
+Current total of 108 routines.
+
+Routine: 
+SYNFMED2  
+Current total of 109 routines.
+
+Routine: 
+SYNFMEDT  
+Current total of 110 routines.
+
+Routine: 
+SYNFPAN   
+Current total of 111 routines.
+
+Routine: 
+SYNFPAT   
+Current total of 112 routines.
+
+Routine: 
+SYNFPR2   
+Current total of 113 routines.
+
+Routine: 
+SYNFPRB   
+Current total of 114 routines.
+
+Routine: 
+SYNFPROC  
+Current total of 115 routines.
+
+Routine: 
+SYNFPUL   
+Current total of 116 routines.
+
+Routine: 
+SYNFTIU   
+Current total of 117 routines.
+
+Routine: 
+SYNFTIUA  
+Current total of 118 routines.
+
+Routine: 
+SYNFUTL   
+Current total of 119 routines.
+
+Routine: 
+SYNFVIT   
+Current total of 120 routines.
+
+Routine: 
+SYNGBLLD  
+Current total of 121 routines.
+
+Routine: 
+SYNGRAF   
+Current total of 122 routines.
+
+Routine: 
+SYNGRAPH  
+Current total of 123 routines.
+
+Routine: 
+SYNHTM    
+Current total of 124 routines.
+
+Routine: 
+SYNINIT   
+Current total of 125 routines.
+
+Routine: 
+SYNKIDS   
+Current total of 126 routines.
+
+Routine: 
+SYNLABFX  
+Current total of 127 routines.
+
+Routine: 
+SYNLINIT  
+Current total of 128 routines.
+
+Routine: 
+SYNOS5D1  
+Current total of 129 routines.
+
+Routine: 
+SYNOS5D2  
+Current total of 130 routines.
+
+Routine: 
+SYNOS5D3  
+Current total of 131 routines.
+
+Routine: 
+SYNOS5D4  
+Current total of 132 routines.
+
+Routine: 
+SYNOS5D5  
+Current total of 133 routines.
+
+Routine: 
+SYNOS5D6  
+Current total of 134 routines.
+
+Routine: 
+SYNOS5LD  
+Current total of 135 routines.
+
+Routine: 
+SYNOS5PT  
+Current total of 136 routines.
+
+Routine: 
+SYNQLDM   
+Current total of 137 routines.
+
+Routine: 
+SYNVPR    
+Current total of 138 routines.
+
+Routine: 
+SYNWD     
+Current total of 139 routines.
+
+Routine: 
+SYNWEBRG  
+Current total of 140 routines.
+
+Routine: 
+SYNWEBUT  
+Current total of 141 routines.
+
+Routine: 
+SYNYOTTA  
+Current total of 142 routines.
+
+Routine: 
+
+Current total of 142 routines.
+
+Routine: 
+
+Select BUILD NAME: 
+Select INSTALL NAME: 
+Select PACKAGE NAME: IS       FSC
+
+Include the compiled template routines: N//
+
+Print more than compiled errors and warnings? YES//
+
+Save parameters in ROUTINE file? NO//
+
+Index all called routines? NO//
+
+This report could take some time, Remember to QUEUE the report.
+
+DEVICE:     Right Margin: 132// 
+[5i[6w[4i[?5i[?3h[6w
+
+                                             V. A.  C R O S S  R E F E R E N C E R  7.3
+                                               [5/5/2016 VA Standards & Conventions]
+                                             UCI: VAH CPU: ROU    Dec 04, 2026@05:07:09
+
+The package file Data Dictionaries are being processed.
+
+Processing Options
+
+Processing Help Frames
+
+Processing List Templates
+
+Processing Protocols
+
+Processing Remote Procedures
+
+
+Routines are being processed.
+Routines: 142  Faux Routines: 5
+
+C0FA1C    C0FDM     C0FHIR    C0FHIRBU  C0FHIRD   C0FHIRGF  C0FHIRL   C0FHIRLG  C0FHIRM   C0FHIRP   C0FHIRQ   C0FHIRR   C0FHIRSE
+C0FHIRWS  C0FMAM    C0FPOP    C0FPSL    C0FQRPT   C0FQUAL   C0FR69    C0FR69X   C0FRABOOT C0FTIUST  C0FWADD   C0FWAIC   C0FWAIR
+C0FWAIS   C0FWALG   C0FWAPT   C0FWARR   C0FWBULK  C0FWCAC   C0FWCON   C0FWCP    C0FWCTX   C0FWDOM   C0FWENC   C0FWFUTL  C0FWGRT
+C0FWHSYN  C0FWIDX   C0FWIMM   C0FWLAB   C0FWLNK   C0FWMED   C0FWOS    C0FWPOL   C0FWPRC   C0FWSMOK  C0FWSR    C0FWSTAT  C0FWTIU
+C0FWUPD   C0FWVIT   C0FWVITR  C0FWWBS   C0FWWRT   C0RGAPI   C0RGAUTH  C0RGBNC   C0RGCTX   C0RGFENC  C0RGFENCT C0RGFHB   C0RGFUZZ
+C0RGHLT   C0RGHTTP  C0RGJSNE  C0RGORD   C0RGPAR   C0RGPAT   C0RGREQ   C0RGRES   C0RGSE    C0RGTER   C0RGUGT   C0RGUST   C0RGVER
+C0RGWBS   C0RGWEB   C0RGWRT   C0RGZYEN  C0RGZYFX  C0TSWS    C0TSWSU   SYNAUDIT  SYNBSTS1  SYNCSV    SYNDHP61  SYNDHP62  SYNDHP63
+SYNDHP65  SYNDHP69  SYNDHP91  SYNDHPMP  SYNFALG   SYNFALG2  SYNFAPT   SYNFCP    SYNFENC   SYNFGR    SYNFHF    SYNFHIR   SYNFHIR2
+SYNFHIRU  SYNFIMM   SYNFLAB   SYNFMED   SYNFMED2  SYNFMEDT  SYNFPAN   SYNFPAT   SYNFPR2   SYNFPRB   SYNFPROC  SYNFPUL   SYNFTIU
+SYNFTIUA  SYNFUTL   SYNFVIT   SYNGBLLD  SYNGRAF   SYNGRAPH  SYNHTM    SYNINIT   SYNKIDS   SYNLABFX  SYNLINIT  SYNOS5D1  SYNOS5D2
+SYNOS5D3  SYNOS5D4  SYNOS5D5  SYNOS5D6  SYNOS5LD  SYNOS5PT  SYNQLDM   SYNVPR    SYNWD     SYNWEBRG  SYNWEBUT  SYNYOTTA
+
+          Data Dictionaries
+|help     |list     |opt      |ptcl     |rpc
+
+--- CROSS REFERENCING ---
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 1
+
+C0FA1C        * *  23 Lines,  894 Bytes, Checksum: B1209067
+C0FA1C   ; VEHU/Codex - ensure recent A1c Observation evidence ;Sep 24, 2026
+   C0FA1C       S - First line of routine violates the SAC.
+         . ; Not a vital — skip GMV path
+   DFN+5        W - Line contains a CONTROL (non-graphic) character.
+                F - Call to this MISSING LABEL EN^GMVDCSAV
+                F - Call to this MISSING LABEL ADD^LRWU7
+
+C0FDM        * *  116 Lines,  4140 Bytes, Checksum: B17164915
+C0FDM    ; VEHU/Codex - repair R69 diabetes → E11.9 + active problem ;Sep 24, 2026
+   C0FDM        S - First line of routine violates the SAC.
+   C0FDM        W - Line contains a CONTROL (non-graphic) character.
+FIXPOV(DFN,R69,EICD) --
+          ; V POV R69 + diabetes narrative → E11.9
+   FIXPOV       W - Line contains a CONTROL (non-graphic) character.
+         . W "POV ",POV," R69→E11.9 narr=",$E(NARR,1,40),!
+   FIXPOV+12    W - Line contains a CONTROL (non-graphic) character.
+
+C0FHIR        * *  2088 Lines,  96752 Bytes, Checksum: B5901313580
+         ; MS: content.format — mimeType sufficient for text/plain TIU
+   ADDDOCREF+39 W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN(.RTN,"<p>This dashboard is available at /fhir-dashboard. Click Name for the VistA FHIR browser. The Synthea FHIR c
+          olumn opens the stored source bundle in a light-theme browser view. Rows with IEN '-' were discovered from ^LR (non-Synthe
+          a). Quality measures: <a href=""/fhir-quality-dashboards"">/fhir-quality-dashboards</a>.</p>")
+   FHIRIDX+10   S - Line is longer than 245 bytes.
+QUALDASH(RTN) --
+          ; Legacy entry — active quality dashboards summary
+   QUALDASH     W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (96752).
+                S - Routine code exceeds SACC maximum size of 15000 (81708).
+   wsShow       S - Violates VA programming standards.
+   WSSHOWJSON2TJSON+8
+                F - Reference to routine '^%wd'. That isn't in this UCI.
+   WSSHOWFB+22  F - Reference to routine '^SYNJSON'. That isn't in this UCI.
+
+C0FHIRBU        * *  444 Lines,  18554 Bytes, Checksum: B251981023
+         ; Prefer YottaDB C plugin (C0RGFENC) → C0RGJSNE → Kernel XLFJSON.
+   TOJSON+1     W - Line contains a CONTROL (non-graphic) character.
+
+C0FHIRD        * *  771 Lines,  38320 Bytes, Checksum: B954070658
+         ; USQC MS slice Condition.category:screening-assessment — emit once per patient graph.
+   SETCOND+14   W - Line contains a CONTROL (non-graphic) character.
+         ; Prefer numeric SNOMED ids. VPR may park ICD codes in sctc — only pure
+   SETCOND+47   W - Line contains a CONTROL (non-graphic) character.
+CPSCT(NAME) --
+          ; $$ - numeric SNOMED from "… (SCT:nnn)"; skip ASSESS-PLAN tokens
+   CPSCT        W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (38320).
+                S - Routine code exceeds SACC maximum size of 15000 (34462).
+
+C0FHIRL        * *  418 Lines,  19695 Bytes, Checksum: B284556653
+         ; DiagnosticReports exist only in fhir-intake — merge the panels alone
+   GETLAB+29    W - Line contains a CONTROL (non-graphic) character.
+                S - Routine code exceeds SACC maximum size of 15000 (16779).
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 2
+
+C0FHIRLG        * *  1383 Lines,  74879 Bytes, Checksum: B3692471246
+C0FHIRLG ; Codex - RPMS labs from fhir-intake graph ;Aug 03, 2026
+   C0FHIRLG     S - First line of routine violates the SAC.
+         ; bundle's lab Observations come from ^LR with LCH-* ids — unresolved refs
+   REFFIX+2     W - Line contains a CONTROL (non-graphic) character.
+         ; through the loader's labs map — many LOINCs share one #60 name, so the
+   REFFIX+6     W - Line contains a CONTROL (non-graphic) character.
+         I TYPE="MedicationDispense"!(TYPE="MedicationAdministration")!(TYPE="Immunization")!(TYPE="Procedure")!(TYPE="AdverseEvent"
+          )!(TYPE="DeviceRequest")!(TYPE="Task")!(TYPE="FamilyMemberHistory")!(TYPE="DiagnosticReport")!(TYPE="MedicationRequest")!(
+          TYPE="Observation") D PROVONE(.RTN,TYPE,RID)
+   EMITCL+48    S - Line is longer than 245 bytes.
+         I TYPE="Immunization"!(TYPE="Procedure")!(TYPE="MedicationDispense")!(TYPE="MedicationAdministration")!(TYPE="AdverseEvent"
+          )!(TYPE="DeviceRequest")!(TYPE="Task")!(TYPE="DiagnosticReport")!(TYPE="MedicationRequest")!(TYPE="PractitionerRole") D AD
+          DPRAC^C0FHIR(.RTN,1,"PROGRAMMER,ONE")
+   EMITCL+49    S - Line is longer than 245 bytes.
+                S - Routine exceeds SACC maximum size of 20000 (74879).
+                S - Routine code exceeds SACC maximum size of 15000 (65782).
+
+C0FHIRM        * *  291 Lines,  17408 Bytes, Checksum: B230518339
+                S - Routine code exceeds SACC maximum size of 15000 (16197).
+
+C0FHIRP        * *  413 Lines,  16751 Bytes, Checksum: B243819450
+         ; Synthea V CPT rows often keep OS5 hybrids that never resolve to SCT/CPT —
+   SETPROC+31   W - Line contains a CONTROL (non-graphic) character.
+         ; fall back to a text→SNOMED map so quality measures see coded Procedures.
+   SETPROC+32   W - Line contains a CONTROL (non-graphic) character.
+PROCTXT(NAME,SCT,SDISP) --
+          ; $$ text → SNOMED for common Synthea procedure narratives
+   PROCTXT      W - Line contains a CONTROL (non-graphic) character.
+
+C0FHIRQ        * *  138 Lines,  5641 Bytes, Checksum: B32136970
+C0FHIRQ  ; VAMC/Codex - ServiceRequest builders (radiology orders) ;Jul 30, 2026
+   C0FHIRQ      S - First line of routine violates the SAC.
+         ; SNOMED Imaging (procedure) — service-category#imaging is not in that CodeSystem.
+   SETRAO+15    W - Line contains a CONTROL (non-graphic) character.
+
+C0FHIRWS        * *  464 Lines,  24605 Bytes, Checksum: B550123833
+QDASH(RTN,FILTER) --
+          ; Legacy /fhir-quality-dashboard → active summary
+   QDASH        W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (24605).
+                S - Routine code exceeds SACC maximum size of 15000 (23424).
+
+C0FMAM        * *  59 Lines,  2172 Bytes, Checksum: B5601408
+C0FMAM   ; VEHU/Codex - file screening mammography V CPT for CMS125 ;Sep 24, 2026
+   C0FMAM       S - First line of routine violates the SAC.
+
+C0FPOP        * *  24 Lines,  725 Bytes, Checksum: B1108652
+C0FPOP   ; VEHU/Codex - seed quality POP for dashboard DFNs ;Sep 24, 2026
+   C0FPOP       S - First line of routine violates the SAC.
+
+C0FPSL        * *  135 Lines,  4791 Bytes, Checksum: B26498421
+C0FPSL   ; VEHU/Codex - Problem Selection List JSON endpoints
+   C0FPSL       S - First line of routine violates the SAC.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 3
+
+C0FPSL        * *  135 Lines,  4791 Bytes, Checksum: B26498421
+   wsCategories S - Violates VA programming standards.
+   wsLists      S - Violates VA programming standards.
+   wsProblems   S - Violates VA programming standards.
+
+C0FQRPT        * *  542 Lines,  35547 Bytes, Checksum: B854548432
+         . ; Avoid ELSE after BUNDLE — BUNDLE's IF DFN>0 can leave $TEST false (M ELSE pitfall).
+   WSRPT+10     W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"""extension"":[{""url"":""http://hl7.org/fhir/us/davinci-deqm/StructureDefinition/extension-measureSc
+          oring"",""valueCodeableConcept"":{""coding"":[{""system"":""http://terminology.hl7.org/CodeSystem/measure-scoring"",""code
+          "":""proportion"",""display"":""Proportion""}]}}],")
+   REPORT+12    S - Line is longer than 245 bytes.
+         . IF OP="validate" SET SUB="HL7 validator (davinci-deqm 5.0.0) — live Individual MeasureReport (Patient/"_DFN_")"
+   OUTPAGE+5    W - Line contains a CONTROL (non-graphic) character.
+         . ELSE  SET SUB="DEQM receiver (deqm-test-server) — live Individual Bundle (Patient/"_DFN_")"
+   OUTPAGE+6    W - Line contains a CONTROL (non-graphic) character.
+         . IF OP="validate" SET SUB="HL7 validator (davinci-deqm 5.0.0, hosted on cds1) — live DEQM Summary MeasureReport"
+   OUTPAGE+8    W - Line contains a CONTROL (non-graphic) character.
+         . ELSE  SET SUB="Reference DEQM receiver (deqm-test-server on cds1) — live submission Bundle"
+   OUTPAGE+9    W - Line contains a CONTROL (non-graphic) character.
+         DO HDR^C0FQUAL(.RTN,CMS_$SELECT(DFN>0:" / Patient/"_DFN,1:"")_" — "_TITLE,SUB)
+   OUTPAGE+10   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"if(d.actionableErrors){h+='<h3>Actionable errors</h3>';h+=d.actionableErrors.length?'<ul>'+d.actionab
+          leErrors.map(function(e){return '<li class=""no"">'+esc(e)+'</li>';}).join('')+'</ul>':'<p class=""yes"">None &mdash; ever
+          y reported error is known IG noise.</p>';}")
+   OUTPAGE+33   S - Line is longer than 245 bytes.
+         QUIT ST_$SELECT(TS'="":" "_TS,1:"")_$SELECT(DET'="":" — "_$EXTRACT(DET,1,80),1:"")
+   OPSTAT+8     W - Line contains a CONTROL (non-graphic) character.
+WSRPTPG(RTN,FILTER) --
+          ; GET /fhir-quality-reporting — pipeline page (HTML)
+   WSRPTPG      W - Line contains a CONTROL (non-graphic) character.
+         DO HDR^C0FQUAL(.RTN,"End-to-End Quality Reporting","DEQM Summary MeasureReport (QRDA Category III replacement) — live fro
+          m this server's aggregates")
+   WSRPTPG+5    W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<li><strong>Calculate</strong> — the <em>Re-evaluate CQL</em> button on each measure dashboard runs
+           official cqm-execution CQL on cds1 and stores per-patient flags and aggregates on this server.</li>")
+   WSRPTPG+15   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<li><strong>Build</strong> — the <em>live report</em> links below generate a DEQM STU5 Summary Meas
+          ureReport from those aggregates at the moment you click, on this server, in M.</li>")
+   WSRPTPG+16   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<li><strong>Validate</strong> — the <em>Validate</em> button sends the live report to the HL7 valid
+          ator (davinci-deqm 5.0.0 package, hosted on cds1) and records the outcome below. On a patient row it also re-runs official
+           CQL for that DFN and updates IPP/DENOM/NUMER/DENEX.</li>")
+   WSRPTPG+17   S - Line is longer than 245 bytes.
+   WSRPTPG+17   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<li><strong>Submit</strong> — the <em>Submit</em> button sends the transaction Bundle (reporter Org
+          anization + MeasureReport) to the hosted reference DEQM receiver (deqm-test-server on cds1) and records the receiver respo
+          nse below.</li>")
+   WSRPTPG+18   S - Line is longer than 245 bytes.
+   WSRPTPG+18   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<p class=""muted"">This replaces QRDA Category III aggregate reporting on the CMS FHIR dQM path. Live
+           exports are tagged <code>setsum-live</code> with cohort provenance; frozen artifacts under the MeasureReport index hold t
+          he reviewed official-cql freeze used for exchange.</p>")
+   WSRPTPG+20   S - Line is longer than 245 bytes.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 4
+
+C0FQRPT        * *  542 Lines,  35547 Bytes, Checksum: B854548432
+         DO ADDLN^C0FHIR(.RTN," measure dashboard's curated cohort table — open a measure below, then use the live indv report /")
+   WSRPTPG+22   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<h2>Active measures — live reports</h2>")
+   WSRPTPG+26   W - Line contains a CONTROL (non-graphic) character.
+         . . SET ROW=ROW_"<td><button type=""button"" class=""btn rptop"" data-m="""_CMS_""" data-op=""validate"">Validate</button><
+          br><span class=""muted"" id=""st-validate-"_CMS_""">"_$$HTMLESC^C0FHIR($$OPSTAT(CMS,"validate"))_"</span>"_$$OUTLNK(CMS,"v
+          alidate")_"</td>"
+   WSRPTPG+48   S - Line is longer than 245 bytes.
+         . . SET ROW=ROW_"<td><button type=""button"" class=""btn rptop"" data-m="""_CMS_""" data-op=""submit"">Submit</button><br><
+          span class=""muted"" id=""st-submit-"_CMS_""">"_$$HTMLESC^C0FHIR($$OPSTAT(CMS,"submit"))_"</span>"_$$OUTLNK(CMS,"submit")_
+          "</td>"
+   WSRPTPG+49   S - Line is longer than 245 bytes.
+         . ELSE  SET ROW=ROW_"<td class=""muted"">—</td><td class=""muted"">—</td><td class=""muted"">—</td>"
+   WSRPTPG+50   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"b.disabled=true;if(s)s.textContent='starting…';")
+   WSRPTPG+61   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"if(s)s.textContent='running… (page reloads)';setTimeout(function(){location.reload();},5000);")
+   WSRPTPG+65   W - Line contains a CONTROL (non-graphic) character.
+         . ; Paired IFs (not ELSE) — avoid $TEST leak from nested IF inside DO.
+   RPTLOG+15    W - Line contains a CONTROL (non-graphic) character.
+         IF CNT=0 DO ADDLN^C0FHIR(.RTN,"<tr><td colspan=""5"" class=""muted"">No runs recorded yet — use Validate / Submit above o
+          r on a measure dashboard.</td></tr>")
+   RPTLOG+24    W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (35547).
+                S - Routine code exceeds SACC maximum size of 15000 (31726).
+
+C0FQUAL        * *  1105 Lines,  60256 Bytes, Checksum: B2166485157
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEEDCRIT+4   W - Line contains a CONTROL (non-graphic) character.
+         ; CMS130 — colorectal
+   SEEDCRIT+5   W - Line contains a CONTROL (non-graphic) character.
+         DO SETMETA("CMS130v14","Adults 46-75 at end of MP with a qualifying outpatient encounter.","Calendar year 2026",DOCS,TOOLS,
+          "official-cql","Same as Initial Population.","Appropriate colorectal screening: FOBT/FIT in MP, FIT-DNA within 3 years, fl
+          ex sig or CT colonography within 5 years, or colonoscopy within 10 years.")
+   SEEDCRIT+6   S - Line is longer than 245 bytes.
+         ; CMS125 — breast
+   SEEDCRIT+7   W - Line contains a CONTROL (non-graphic) character.
+         DO SETMETA("CMS125v14","Female patients 42-74 at end of MP with a qualifying outpatient encounter.","Calendar year 2026",DO
+          CS,TOOLS,"official-cql","Same as Initial Population.","Mammography performed in the lookback window ending at the measurem
+          ent period.")
+   SEEDCRIT+8   S - Line is longer than 245 bytes.
+         ; CMS165 — BP control
+   SEEDCRIT+9   W - Line contains a CONTROL (non-graphic) character.
+         DO SETMETA("CMS165v14","Adults 18-85 with essential hypertension overlapping the first 6 months of the MP and a qualifying 
+          outpatient encounter.","Calendar year 2026",DOCS,TOOLS,"official-cql","Same as Initial Population.","Most recent BP in the
+           MP is controlled (systolic <140 and diastolic <90).")
+   SEEDCRIT+10  S - Line is longer than 245 bytes.
+         ; CMS122 — glycemic (inverse)
+   SEEDCRIT+11  W - Line contains a CONTROL (non-graphic) character.
+         DO SETMETA("CMS122v14","Adults 18-75 with diabetes overlapping the MP and a qualifying encounter.","Calendar year 2026",DOC
+          S,TOOLS,"official-cql","Same as Initial Population.","Most recent glycemic status is >9%, missing, or without a result (po
+          or control; inverse measure).")
+   SEEDCRIT+12  S - Line is longer than 245 bytes.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 5
+
+C0FQUAL        * *  1105 Lines,  60256 Bytes, Checksum: B2166485157
+         ; CMS138 — tobacco (multi-rate; keep brief)
+   SEEDCRIT+13  W - Line contains a CONTROL (non-graphic) character.
+         DO SETMETA("CMS138v14","Age 12+ at start of MP with qualifying visits (2+ visits or 1 preventive visit).","Calendar year 20
+          26",DOCS,TOOLS,"official-cql","Rate-specific: screened cohort (Denom 1/3) or tobacco users among screened (Denom 2).","Rat
+          e-specific: tobacco screening documented (Numer 1), cessation for users (Numer 2), or screening plus cessation when indica
+          ted (Numer 3).")
+   SEEDCRIT+14  S - Line is longer than 245 bytes.
+         ; CMS2 — depression
+   SEEDCRIT+15  W - Line contains a CONTROL (non-graphic) character.
+         DO SETMETA("CMS2v15","Age 12+ at start of MP with a qualifying encounter during the MP.","Calendar year 2026",DOCS,TOOLS,"o
+          fficial-cql","Same as Initial Population.","Depression screening with negative result, or positive result with documented 
+          follow-up/treatment.")
+   SEEDCRIT+16  S - Line is longer than 245 bytes.
+SEEDC0X  ; 2026-07-26 C0X population IPP → CQL SETPOP aggregates
+   SEEDC0X      W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS165v14",23,19,16,15,0,"2026-07-26","c0x IPP→CQL (19 IPP / 16 DENOM / 15 NUMER)")
+   SEEDC0X+1    W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS122v14",9,5,4,0,0,"2026-07-26","c0x IPP→CQL")
+   SEEDC0X+2    W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS130v14",17,13,9,1,0,"2026-07-26","c0x IPP→CQL")
+   SEEDC0X+3    W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEED130+4    W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS130v14",17,13,9,1,0,"2026-07-26","c0x IPP→CQL")
+   SEED130+9    W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEED138+4    W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEED2+4      W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEED125+4    W - Line contains a CONTROL (non-graphic) character.
+SEEDSUM25 ; Overnight 2026-07-24 CQL re-eval (selected-18) → dashboard aggregates
+   SEEDSUM25    W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEEDSUM25+4  W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS165v14",23,19,16,15,0,"2026-07-26","c0x IPP→CQL (19 IPP / 16 DENOM / 15 NUMER)")
+   SEEDSUM25+8  W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS122v14",9,5,4,0,0,"2026-07-26","c0x IPP→CQL")
+   SEEDSUM25+12 W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEEDMETA+6   W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS165v14",23,19,16,15,0,"2026-07-26","c0x IPP→CQL (19 IPP / 16 DENOM / 15 NUMER)")
+   SEEDMETA+8   W - Line contains a CONTROL (non-graphic) character.
+         SET TOOLS=TOOLS_" VSAC SVS expansions; FHIR→QDM via fhir-to-qdm-patient.js"
+   SEEDMETA+13  W - Line contains a CONTROL (non-graphic) character.
+         DO SETSUM("CMS122v14",9,5,4,0,0,"2026-07-26","c0x IPP→CQL")
+   SEEDMETA+15  W - Line contains a CONTROL (non-graphic) character.
+         ; Population nesting: NUMER/DENEX only count inside DENOM (≤ IPP).
+   SETSUM+3     W - Line contains a CONTROL (non-graphic) character.
+YN(V)    ; 1/0/empty → Yes/No/—
+   YN           W - Line contains a CONTROL (non-graphic) character.
+         IF $GET(V)="" QUIT "—"
+   YN+1         W - Line contains a CONTROL (non-graphic) character.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 6
+
+C0FQUAL        * *  1105 Lines,  60256 Bytes, Checksum: B2166485157
+         DO HDR(.RTN,CMS_" — "_TITLE,"Single-measure quality dashboard")
+   MEASURE+16   W - Line contains a CONTROL (non-graphic) character.
+         ; Curated CQL cohort rows from ^C0FQUAL("POP") — always listed first
+   MEASURE+32   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"s.textContent='working…';")
+   MEASURE+43   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"s.textContent=(j.message||j.status||'ok')+' — reloading…'; setTimeout(function(){location.reload(
+          );},600);});})")
+   MEASURE+47   W - Line contains a CONTROL (non-graphic) character.
+         . ELSE  SET ROW=ROW_"<td class=""muted"" title=""No published freeze for this DFN — use Live DEQM indv"">—</td>"
+   MEASURE+81   W - Line contains a CONTROL (non-graphic) character.
+         . ELSE  SET ROW=ROW_"<td class=""muted"">—</td></tr>"
+   MEASURE+96   W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"b.disabled=true;if(s)s.textContent='starting…';")
+   MEASURE+106  W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"if(s)s.textContent='running… (page reloads)';setTimeout(function(){location.reload();},5000);")
+   MEASURE+111  W - Line contains a CONTROL (non-graphic) character.
+         . ELSE  SET IPP="—",DENOM="—",NUMER="—",DENEX="—",EVID=""
+   MEASURE+135  W - Line contains a CONTROL (non-graphic) character.
+         . ELSE  SET ROW=ROW_"<td class=""muted"">—</td>"
+   MEASURE+148  W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"<p class=""muted"">Per-DFN flags: SETPOP^C0FQUAL. MeasureReports from SETPOP_MANIFEST under <a href="
+          "/filesystem/quality/measurereports/index.html"">/filesystem/quality/measurereports/index.html</a> (directory URLs are not
+           listable).</p>")
+   MHEAD+54     S - Line is longer than 245 bytes.
+         DO ADDLN^C0FHIR(.RTN,"<p class=""muted"">Runs official cqm-execution on cds1 for this server's curated POP DFNs (cds1 fetch
+          es /fhir when public; localhost hosts send refreshed inline bundles so post-writeback Procedure evidence is included). Upd
+          ates SETPOP/SETSUM. Separate from AI Consult.</p>")
+   MHEAD+60     S - Line is longer than 245 bytes.
+         DO ADDLN^C0FHIR(.RTN,"b.disabled=true;s.textContent='starting…';")
+   MHEAD+65     W - Line contains a CONTROL (non-graphic) character.
+         DO ADDLN^C0FHIR(.RTN,"s.textContent='running… (background)'; var n=0; var iv=setInterval(function(){n++; if(n>90){clearIn
+          terval(iv);s.textContent='still running — reload manually';b.disabled=false;return;} location.reload();},3000);")
+   MHEAD+69     W - Line contains a CONTROL (non-graphic) character.
+PCLS(V)  ; CSS class for Yes/No/—
+   PCLS         W - Line contains a CONTROL (non-graphic) character.
+         SET WH=$GET(^%webhome)
+   QMRDIR+6     W - Invalid global variable name.
+         IF DIR'=""!($GET(^%webhome)'="") GOTO QMRSTO
+   QMRDIR+15    W - Invalid global variable name.
+         ; Inline bundles run in TaskMan — default refresh so post-writeback evidence is not stale.
+   WSREEVAL2+12 W - Line contains a CONTROL (non-graphic) character.
+REEVALJ(CMS) --
+          ; Background worker: cds1 evaluate-cohort → SETPOP/SETSUM
+   REEVALJ      W - Line contains a CONTROL (non-graphic) character.
+         ; Use 0/1 so XLFJSON emits JSON boolean/number — string "false" is truthy in cds1
+   REEVALJ+12   W - Line contains a CONTROL (non-graphic) character.
+         ; Always RESUM from clamped POP rows — cds1 summary can count NUMER outside DENOM.
+   REEVALJ+27   W - Line contains a CONTROL (non-graphic) character.
+REEVAL1(CMS,DFN,OUT,ERR) --
+          ; One-patient CQL via cds1 → SETPOP + RESUM (used by Validate)
+   REEVAL1      W - Line contains a CONTROL (non-graphic) character.
+         ; Include localhost / 127.0.0.1 — NEEDINLINE forces inline bundles (cds1 cannot fetch private hosts).
+   FHIRBASE+13  W - Line contains a CONTROL (non-graphic) character.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 7
+
+C0FQUAL        * *  1105 Lines,  60256 Bytes, Checksum: B2166485157
+LOADDFNS(REQ,CMS,N,ERR) --
+          ; patients[] only — cds1 fetches each DFN from fhirBase
+   LOADDFNS     W - Line contains a CONTROL (non-graphic) character.
+         ; REF comes from REEVALJ (stored on ^C0FQUAL("REEVAL")) — HTTPARGS is gone in TaskMan.
+   LOADBND+3    W - Line contains a CONTROL (non-graphic) character.
+WSRECOMP2(OUT,BODY) --
+          ; Apply accepted quality actions → SETPOP + SETSUM
+   WSRECOMP2    W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (60256).
+                S - Routine code exceeds SACC maximum size of 15000 (54345).
+
+C0FR69        * *  92 Lines,  3150 Bytes, Checksum: B10215953
+C0FR69   ; VEHU/Codex - repair R69 HTN → I10 + active problem ;Sep 24, 2026
+   C0FR69       S - First line of routine violates the SAC.
+   C0FR69       W - Line contains a CONTROL (non-graphic) character.
+FIXPOV(DFN,R69,I10) --
+          ; V POV .01 R69 + HTN narrative → I10
+   FIXPOV       W - Line contains a CONTROL (non-graphic) character.
+         . W "POV ",POV," R69→I10 narr=",$E(NARR,1,40),!
+   FIXPOV+10    W - Line contains a CONTROL (non-graphic) character.
+
+C0FR69X        * *  75 Lines,  2921 Bytes, Checksum: B9618884
+C0FR69X  ; VEHU/Codex - residual R69 POV narrative → better ICD ;Sep 24, 2026
+   C0FR69X      S - First line of routine violates the SAC.
+   C0FR69X      W - Line contains a CONTROL (non-graphic) character.
+         ; invent measure membership for CQL — just cleaner Condition coding.
+   C0FR69X+5    W - Line contains a CONTROL (non-graphic) character.
+         . W "POV ",POV," R69→",MAP," ",$E(NARR,1,40),!
+   GO+13        W - Line contains a CONTROL (non-graphic) character.
+MAP(N)   ; $$ - narrative → ICD-10-CM
+   MAP          W - Line contains a CONTROL (non-graphic) character.
+
+C0FRABOOT       * *  93 Lines,  3612 Bytes, Checksum: B13242012
+C0FRABOOT ; Codex - Bootstrap minimal RA mammo site for RPMS demos ;Aug 02, 2026
+   C0FRABOOT    S - First line of routine violates the SAC.
+
+C0FTIUST        * *  124 Lines,  4620 Bytes, Checksum: B21243652
+C0FTIUST ; VEHU/Codex - Read-only TIU / visit linkage stats (dev diagnostics)
+   C0FTIUST     S - First line of routine violates the SAC.
+         ;   /tiuvpatients?limit=n&dfn= (optional) — distinct DFNs with ^TIU(8925,"V",vst,...)
+   C0FTIUST+5   W - Line contains a CONTROL (non-graphic) character.
+   wsTIUStats   S - Violates VA programming standards.
+   wsTIUVPatients
+                S - Violates VA programming standards.
+
+C0FWADD        * *  445 Lines,  17674 Bytes, Checksum: B254920256
+C0FWADD  ; VEHU/Codex - C0FW /addpatient handler ;May 13, 2026
+   C0FWADD      S - First line of routine violates the SAC.
+         ; Early Synthea ICN dedupe: kill this graph IEN if UUID→ICN already filed
+   ADDJSON+17   W - Line contains a CONTROL (non-graphic) character.
+                S - Routine code exceeds SACC maximum size of 15000 (15992).
+
+C0FWAIC        * *  143 Lines,  6516 Bytes, Checksum: B41112560
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 8
+
+C0FWAIC        * *  143 Lines,  6516 Bytes, Checksum: B41112560
+C0FWAIC  ; VEHU/Codex - C0FW AI Consult DiagnosticReport filing ;Jun 04, 2026
+   C0FWAIC      S - First line of routine violates the SAC.
+
+C0FWAIR        * *  101 Lines,  4377 Bytes, Checksum: B24227859
+C0FWAIR  ; VEHU/Codex - AI Consult quality review apply ;Jul 18, 2026
+   C0FWAIR      S - First line of routine violates the SAC.
+
+C0FWAIS        * *  373 Lines,  15967 Bytes, Checksum: B229495867
+C0FWAIS  ; VEHU/Codex - AI Consult web service orchestration ;Jun 05, 2026
+   C0FWAIS      S - First line of routine violates the SAC.
+         S @R@("presentedForm",1,"data")=$$ENCODE64^SYNWEBUT("# AI Consult Problem List Pick List"_$C(10)_$C(10)_"Selected "_CNT_" e
+          xisting problem-list condition(s) as visit-purpose candidates."_$C(10)_$C(10)_"No automatic medical-record update was perf
+          ormed."_$C(10))
+   FBACK+32     S - Line is longer than 245 bytes.
+
+C0FWALG        * *  132 Lines,  5746 Bytes, Checksum: B30392779
+C0FWALG  ; VEHU/Codex - C0FW allergy writeback adapter ;May 09, 2026
+   C0FWALG      S - First line of routine violates the SAC.
+
+C0FWAPT        * *  11 Lines,  377 Bytes, Checksum: B749424
+C0FWAPT  ; VEHU/Codex - C0FW appointment writeback adapter ;May 09, 2026
+   C0FWAPT      S - First line of routine violates the SAC.
+
+C0FWARR        * *  42 Lines,  1780 Bytes, Checksum: B4458777
+C0FWARR  ; VEHU/Codex - bundles that arrived on the intake graph ;Nov 28, 2026
+   C0FWARR      S - First line of routine violates the SAC.
+
+C0FWBULK        * *  66 Lines,  2415 Bytes, Checksum: B7113937
+C0FWBULK ; VEHU/Codex - C0FW directory bulk Synthea load ;Aug 07, 2026
+   C0FWBULK     S - First line of routine violates the SAC.
+READJSON(DIR,FILE,OUT) --
+          ; $$1 if OUT(1..n) filled with ≤12k chunks of FILE
+   READJSON     W - Line contains a CONTROL (non-graphic) character.
+         ; no EXCEPTION= on OPEN — it STACKOFLOWs on this GT.M during READ loops.
+   READJSON+7   W - Line contains a CONTROL (non-graphic) character.
+         . R X#12000:5
+   READJSON+13  I - Star or pound READ used.
+         . I '$T!($ZEOF) S EOF=1
+   READJSON+14  S - Non-standard $Z special variable used.
+         C IO
+   READJSON+17  S - 'Close' command should be invoked through 'D ^%ZISC'.
+EOR      
+   EOR          W - Null line (no commands or comment).
+
+C0FWCAC        * *  817 Lines,  33134 Bytes, Checksum: B786970855
+C0FWCAC  ; VEHU/Codex - Cached FHIR bundle search indexes ;Jul 05, 2026
+   C0FWCAC      S - First line of routine violates the SAC.
+         . ; One cache per patient — newest — so stale CIDs cannot shadow fixed resources.
+   SEARCHALL+8  W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (33134).
+                S - Routine code exceeds SACC maximum size of 15000 (28420).
+
+C0FWCON        * *  656 Lines,  30256 Bytes, Checksum: B567782102
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 9
+
+C0FWCON        * *  656 Lines,  30256 Bytes, Checksum: B567782102
+C0FWCON  ; VEHU/Codex - C0FW condition writeback adapter ;May 09, 2026
+   C0FWCON      S - First line of routine violates the SAC.
+         ; Reject Lexicon catch-all R69 / R69. — that is Illness, unspecified, not a map.
+   SCTICD10+2   W - Line contains a CONTROL (non-graphic) character.
+SCTMAP(SCT) --
+          ; $$ - Explicit SCT→ICD-10 when Lexicon is stale or missing
+   SCTMAP       W - Line contains a CONTROL (non-graphic) character.
+         I SCT=735607009 Q "M25.50" ; Chronic pain (finding) → unspecified joint pain proxy when R69
+   SCTMAP+34    W - Line contains a CONTROL (non-graphic) character.
+         ; showfhir harvest 2026-09-28 — high-frequency Condition errors
+   SCTMAP+38    W - Line contains a CONTROL (non-graphic) character.
+         I SCT=266934004 Q "Z91.89" ; Transport problem (finding) — history/other
+   SCTMAP+47    W - Line contains a CONTROL (non-graphic) character.
+         ; .07 NMBR is required (unique per patient/location) — missing it yields
+   ADDPROB+24   W - Line contains a CONTROL (non-graphic) character.
+         ; AA subscript is reverse NMBR in some builds — normalize to integer
+   NEXTNMBR+4   W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (30256).
+                S - Routine code exceeds SACC maximum size of 15000 (25735).
+   ADDPROB+11   F - Reference to routine '^APCDALV2'. That isn't in this UCI.
+   ADDPROB+10   F - Reference to routine '^APCDALV2'. That isn't in this UCI.
+
+C0FWCP        * *  279 Lines,  12298 Bytes, Checksum: B120781458
+C0FWCP   ; VEHU/Codex - C0FW CarePlan writeback as SYN CP health factors ;Sep 09, 2026
+   C0FWCP       S - First line of routine violates the SAC.
+
+C0FWCTX        * *  45 Lines,  1649 Bytes, Checksum: B1419612
+C0FWCTX  ; VEHU/Codex - C0FW runtime context ;May 09, 2026
+   C0FWCTX      S - First line of routine violates the SAC.
+
+C0FWDOM        * *  187 Lines,  8789 Bytes, Checksum: B62742743
+C0FWDOM  ; VEHU/Codex - C0FW update domain dispatcher ;May 09, 2026
+   C0FWDOM      S - First line of routine violates the SAC.
+         ; graph load log BEFORE filing starts. Advisory only — filing proceeds and
+   DEPCHK+5     W - Line contains a CONTROL (non-graphic) character.
+
+C0FWENC        * *  929 Lines,  43324 Bytes, Checksum: B1248185975
+C0FWENC  ; VEHU/Codex - C0FW encounter writeback adapter ;May 09, 2026
+   C0FWENC      S - First line of routine violates the SAC.
+         ; Mirrors ENCTUPD^SYNDHP61: Encounter.type SCT/CPT → file 81 code → PROCEDURE row.
+   ADDVTYP+1    W - Line contains a CONTROL (non-graphic) character.
+VTYDEF(LOC) --
+          ; $$ - optional site clinic→visit-type CPT/OS5 (P2b)
+   VTYDEF       W - Line contains a CONTROL (non-graphic) character.
+VTYMAP(SCT) --
+          ; $$ - visit-type SCT → CPT or OS5 (sct2cpt, then sct2os5enc, then sct2os5)
+   VTYMAP       W - Line contains a CONTROL (non-graphic) character.
+SCTICD10(SCT) --
+          ; $$ - SNOMED CT → ICD-10 diagnosis ien; prefer maps, reject R69
+   SCTICD10     W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (43324).
+                S - Routine code exceeds SACC maximum size of 15000 (37979).
+   RPMS+5       F - Reference to routine '^APCDALV'. That isn't in this UCI.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 10
+
+C0FWENC        * *  929 Lines,  43324 Bytes, Checksum: B1248185975
+   RPMSVIS+14   F - Reference to routine '^APCDALV'. That isn't in this UCI.
+   RPMS+6       F - Reference to routine '^APCDALVR'. That isn't in this UCI.
+   RPMSVF+11    F - Reference to routine '^APCDALVR'. That isn't in this UCI.
+
+C0FWFUTL        * *  215 Lines,  6203 Bytes, Checksum: B40062868
+C0FWFUTL ; VEHU/Codex - C0FW update utilities ;May 09, 2026
+   C0FWFUTL     S - First line of routine violates the SAC.
+
+C0FWGRT        * *  84 Lines,  2616 Bytes, Checksum: B7498821
+C0FWGRT  ; VEHU/Codex - C0FW graph root adapter ;May 09, 2026
+   C0FWGRT      S - First line of routine violates the SAC.
+   ROOT+5       F - Reference to routine '^%wd'. That isn't in this UCI.
+
+C0FWHSYN        * *  43 Lines,  2270 Bytes, Checksum: B9322632
+C0FWHSYN ; VEHU/Codex - SYN Health Factor policy wrapper ;May 13, 2026
+   C0FWHSYN     S - First line of routine violates the SAC.
+
+C0FWIDX        * *  193 Lines,  7216 Bytes, Checksum: B54755867
+C0FWIDX  ; VEHU/Codex - C0FW FHIR graph indexing ;May 09, 2026
+   C0FWIDX      S - First line of routine violates the SAC.
+         ; Used by /updatepatient on large graphs — full INDEX rewrites tens of thousands of triples.
+   INDEXADD+1   W - Line contains a CONTROL (non-graphic) character.
+
+C0FWIMM        * *  162 Lines,  7418 Bytes, Checksum: B48440226
+C0FWIMM  ; VEHU/Codex - C0FW immunization writeback adapter ;May 09, 2026
+   C0FWIMM      S - First line of routine violates the SAC.
+
+C0FWLAB        * *  282 Lines,  13801 Bytes, Checksum: B113150664
+C0FWLAB  ; VEHU/Codex - C0FW lab writeback via SYN/ISI ;Jul 18, 2026
+   C0FWLAB      S - First line of routine violates the SAC.
+UANORM(VAL,LOINC,TEST) --
+          ; $$ - Synthea UA / set-of-codes → VistA #60 answers
+   UANORM       W - Line contains a CONTROL (non-graphic) character.
+UADIP(LOINC,TEST,X) --
+          ; $$ - numeric strip result → NEG/TRACE/1+…4+
+   UADIP        W - Line contains a CONTROL (non-graphic) character.
+         ; Empty → SYNDHP63 omits COLLECTION_SAMPLE → ISI uses #60.03 default.
+   CSAMP+2      W - Line contains a CONTROL (non-graphic) character.
+
+C0FWLNK        * *  35 Lines,  1271 Bytes, Checksum: B3622684
+C0FWLNK  ; VEHU/Codex - C0FW graph patient link helpers ;May 09, 2026
+   C0FWLNK      S - First line of routine violates the SAC.
+
+C0FWMED        * *  159 Lines,  7452 Bytes, Checksum: B47254328
+C0FWMED  ; VEHU/Codex - C0FW medication writeback via SYNFMED Rx ;Sep 09, 2026
+   C0FWMED      S - First line of routine violates the SAC.
+
+C0FWOS        * *  26 Lines,  1041 Bytes, Checksum: B585681
+         Q $P($SYSTEM,",")=47
+   ISGTM+1      F - Invalid or wrong number of arguments to a function.
+
+C0FWPOL        * *  111 Lines,  3516 Bytes, Checksum: B13509261
+C0FWPOL  ; VEHU/Codex - C0FW writeback policy ;May 13, 2026
+   C0FWPOL      S - First line of routine violates the SAC.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 11
+
+C0FWPRC        * *  284 Lines,  13430 Bytes, Checksum: B135721542
+C0FWPRC  ; VEHU/Codex - C0FW procedure writeback (VEHU SYN + RPMS PCE) ;Aug 02, 2026
+   C0FWPRC      S - First line of routine violates the SAC.
+         I SCT=1344991005 Q "C0DFU" ; CMS2 adult depression follow-up counseling (unique OS5→SCT)
+   SCT2OS5+19   W - Line contains a CONTROL (non-graphic) character.
+
+C0FWSMOK        * *  132 Lines,  7168 Bytes, Checksum: B45982477
+C0FWSMOK ; VEHU/Codex - C0FW smoking-status Observation -> V Health Factor ;Jul 31, 2026
+   C0FWSMOK     S - First line of routine violates the SAC.
+
+C0FWSR        * *  234 Lines,  10244 Bytes, Checksum: B85215810
+C0FWSR   ; VEHU/Codex - C0FW ServiceRequest writeback via ORDER^RAMAG02 ;Aug 02, 2026
+   C0FWSR       S - First line of routine violates the SAC.
+
+C0FWSTAT        * *  55 Lines,  2403 Bytes, Checksum: B6849411
+C0FWSTAT ; VEHU/Codex - C0FW domain status helpers ;May 09, 2026
+   C0FWSTAT     S - First line of routine violates the SAC.
+         ; NOTE: do NOT call this for the no-DFN orphan-row path — replaying that
+   STAGED+7     W - Line contains a CONTROL (non-graphic) character.
+
+C0FWTIU        * *  266 Lines,  11716 Bytes, Checksum: B108322000
+C0FWTIU  ; VEHU/Codex - C0FW TIU document writeback adapter ;May 09, 2026
+   C0FWTIU      S - First line of routine violates the SAC.
+
+C0FWUPD        * *  102 Lines,  4124 Bytes, Checksum: B21027208
+C0FWUPD  ; VEHU/Codex - C0FW /updatepatient handler ;May 09, 2026
+   C0FWUPD      S - First line of routine violates the SAC.
+         . ; Existing row: append only — never M-copy/reindex the whole graph
+   wsUpdatePatient+40
+                W - Line contains a CONTROL (non-graphic) character.
+   wsUpdatePatient
+                S - Violates VA programming standards.
+
+C0FWVIT        * *  297 Lines,  11443 Bytes, Checksum: B110912053
+C0FWVIT  ; VEHU/Codex - C0FW vital writeback ;May 09, 2026
+   C0FWVIT      S - First line of routine violates the SAC.
+
+C0FWVITR        * *  74 Lines,  3427 Bytes, Checksum: B12136031
+C0FWVITR ; VEHU/Codex - repair GMV vitals filed without unit conversion ;Oct 11, 2026
+   C0FWVITR     S - First line of routine violates the SAC.
+
+C0FWWBS        * *  197 Lines,  7765 Bytes, Checksum: B55120106
+C0FWWBS  ; VEHU/Codex - C0FW WriteBack save graph API ;May 09, 2026
+   C0FWWBS      S - First line of routine violates the SAC.
+
+C0FWWRT        * *  90 Lines,  4101 Bytes, Checksum: B17996451
+C0FWWRT  ; VEHU/Codex - patient.fhir.write filing engine (CFH-WRITE-001) ;Sep 09, 2026
+   C0FWWRT      S - First line of routine violates the SAC.
+
+C0RGAPI        * *  100 Lines,  3741 Bytes, Checksum: B17254498
+C0RGAPI  ;C0RG/WorldVistA - RPC entry points (RDK replacement draft);Apr 11, 2026
+   C0RGAPI      S - First line of routine violates the SAC.
+
+C0RGAUTH        * *  46 Lines,  1530 Bytes, Checksum: B3444513
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 12
+
+C0RGAUTH        * *  46 Lines,  1530 Bytes, Checksum: B3444513
+C0RGAUTH ;C0RG/WorldVistA - DUZ and patient access checks;Apr 13, 2026
+   C0RGAUTH     S - First line of routine violates the SAC.
+
+C0RGBNC        * *  87 Lines,  3004 Bytes, Checksum: B10629670
+C0RGBNC  ;C0RG/WorldVistA - RG BUNDLE CONTINUE;Apr 13, 2026
+   C0RGBNC      S - First line of routine violates the SAC.
+
+C0RGCTX        * *  157 Lines,  4804 Bytes, Checksum: B25117871
+C0RGCTX  ;C0RG/WorldVistA - user context persistence helpers;Apr 16, 2026
+   C0RGCTX      S - First line of routine violates the SAC.
+
+C0RGFENC        * *  88 Lines,  2969 Bytes, Checksum: B8385557
+C0RGFENC ;C0RG/WorldVistA - FHIR Bundle encode (plugin / ZYENCODE / JSNE) ;Sep 27, 2026
+   C0RGFENC     S - First line of routine violates the SAC.
+         ; ENCODE(root,dest,err) — same contract as ENCODE^C0RGJSNE.
+   C0RGFENC+3   W - Line contains a CONTROL (non-graphic) character.
+         ;   unset|JSNE|OFF — interpreted C0RGJSNE (the default; no plugin)
+   C0RGFENC+5   W - Line contains a CONTROL (non-graphic) character.
+         ;   AUTO|PLUGIN    — $&c0rgenc.fromlvn (fail loud if missing)
+   C0RGFENC+6   W - Line contains a CONTROL (non-graphic) character.
+         ;   ZYENCODE       — native ZYENCODE^C0RGZYEN (bench; dialect differs)
+   C0RGFENC+7   W - Line contains a CONTROL (non-graphic) character.
+         I '$&c0rgenc.fromlvn("C0RGENCS") D  Q
+   ENCODE+14    S - Violates VA programming standards.
+         . S C0FERR="" D &c0rgenc.lasterr(.C0FERR)
+   ENCODE+15    W - Vendor specific code is restricted.]
+         . D &c0rgenc.reset
+   ENCODE+16    W - Vendor specific code is restricted.]
+         F  S C0FM=$&c0rgenc.chunk(.C0FX) D  Q:'C0FM
+   ENCODE+19    S - Violates VA programming standards.
+         D &c0rgenc.reset
+   ENCODE+21    W - Vendor specific code is restricted.]
+         D &c0rgenc.reset
+   ENCFAIL+2    W - Vendor specific code is restricted.]
+         D FAIL(XUERR,"trap:"_$E($ZS,1,160))
+   ENCFAIL+3    S - Non-standard $Z special variable used.
+FAIL(XUERR,WHY) --
+          ; Hard fail — no JSNE cover-up
+   FAIL         W - Line contains a CONTROL (non-graphic) character.
+         I $&c0rgenc.ping=1 S ^TMP("C0RGFENC",$J,"READY")=1
+   READY+5      S - Violates VA programming standards.
+
+C0RGFENCT       * *  210 Lines,  6704 Bytes, Checksum: B42651141
+C0RGFENCT ;C0RG/WorldVistA - C0RGFENC smoke / P4 bench ;Sep 14, 2026
+   C0RGFENCT    S - First line of routine violates the SAC.
+BENCH    ; P4: 20 warm encodes — JSNE vs PLUGIN vs ZYENCODE (skip if absent)
+   BENCH        W - Line contains a CONTROL (non-graphic) character.
+         ; MODE must be set — GETBNDLA does not call REQMODE (HTTP path does).
+   BENCH+14     W - Line contains a CONTROL (non-graphic) character.
+         I '$&c0rgenc.fromlvn(XUROOT) D  Q
+   ENCODEPL+8   S - Violates VA programming standards.
+         . S C0FERR="" D &c0rgenc.lasterr(.C0FERR)
+   ENCODEPL+9   W - Vendor specific code is restricted.]
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 13
+
+C0RGFENCT       * *  210 Lines,  6704 Bytes, Checksum: B42651141
+         . D &c0rgenc.reset
+   ENCODEPL+10  W - Vendor specific code is restricted.]
+         F  S C0FM=$&c0rgenc.chunk(.C0FX) D  Q:'C0FM
+   ENCODEPL+14  S - Violates VA programming standards.
+         D &c0rgenc.reset
+   ENCODEPL+16  W - Vendor specific code is restricted.]
+         D &c0rgenc.reset
+   ENCPLFAIL+2  W - Vendor specific code is restricted.]
+         D FAIL^C0RGFENC(XUERR,"trap:"_$E($ZS,1,160))
+   ENCPLFAIL+3  S - Non-standard $Z special variable used.
+US()     ; $$ microseconds — YottaDB $ZUT, else IRIS/Cache $ZH (s.fraction)
+   US           W - Line contains a CONTROL (non-graphic) character.
+         I $$ISYDB,$ZUT>0 Q $ZUT
+   US+3         S - Non-standard $Z special variable used.
+   US+3         S - Non-standard $Z special variable used.
+         S T=$ZH,F=$P(T,".",2)_"000000"
+   US+5         S - Non-standard $Z special variable used.
+         N V S V=$ZV
+   ISYDB+1      S - Non-standard $Z special variable used.
+         N V S V=$ZV
+   HOST+1       S - Non-standard $Z special variable used.
+
+C0RGFHB        * *  268 Lines,  9796 Bytes, Checksum: B72241716
+C0RGFHB  ;C0RG/WorldVistA - RG PAT FHIR BUNDLE bridge;Apr 13, 2026
+   C0RGFHB      S - First line of routine violates the SAC.
+         . ; A full JSNE encode of a mid-size chart was ~14s; PLUGIN ~0.3s — either
+   BUNDLE+17    W - Line contains a CONTROL (non-graphic) character.
+         ; formallist aliases ($NA(BUNDLE)->"BUNDLE" loads empty → silent JSNE).
+   ENCODEB+6    W - Line contains a CONTROL (non-graphic) character.
+         . ; M TRY=BUNDLE copied the ENTIRE bundle per probe — tens of seconds on a
+   FITCOUNT+12  W - Line contains a CONTROL (non-graphic) character.
+
+C0RGFUZZ        * *  321 Lines,  11415 Bytes, Checksum: B121430119
+C0RGFUZZ ;C0RG/WorldVistA - encoder fuzzer (adversarial + random) ;Sep 27, 2026
+   C0RGFUZZ     S - First line of routine violates the SAC.
+         ; Surrogates: plugin sanitizes (JSNE does not) — assert exact expected
+   ADV+24       W - Line contains a CONTROL (non-graphic) character.
+AKANJI   ; 漢字 as UTF-8 bytes (M-mode safe)
+   AKANJI       W - Line contains a CONTROL (non-graphic) character.
+AHIRA    ; こんにちは
+   AHIRA        W - Line contains a CONTROL (non-graphic) character.
+AARAB    ; مرحبا
+   AARAB        W - Line contains a CONTROL (non-graphic) character.
+ACYR     ; Привет
+   ACYR         W - Line contains a CONTROL (non-graphic) character.
+AEMOJI   ; 😀 F0 9F 98 80 — continuation bytes in 0x80-0x9F must stay raw
+   AEMOJI       W - Line contains a CONTROL (non-graphic) character.
+ASURRPR  ; high+low pair U+10000 as CESU-8 → proper UTF-8
+   ASURRPR      W - Line contains a CONTROL (non-graphic) character.
+         I C0FK=1 Q $C(230,188,162,229,173,151) ; 漢字
+   RLANG+3      W - Line contains a CONTROL (non-graphic) character.
+         I C0FK=2 Q $C(227,129,147,227,130,147,227,129,171,227,129,161,227,129,175) ; こんにちは
+   RLANG+4      W - Line contains a CONTROL (non-graphic) character.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 14
+
+C0RGFUZZ        * *  321 Lines,  11415 Bytes, Checksum: B121430119
+         I C0FK=4 Q $C(217,133,216,177,216,173,216,168,216,167) ; مرحبا
+   RLANG+6      W - Line contains a CONTROL (non-graphic) character.
+         I C0FK=5 Q $C(208,159,209,128,208,184,208,178,208,181,209,130) ; Привет
+   RLANG+7      W - Line contains a CONTROL (non-graphic) character.
+         I C0FK=7 Q $C(240,159,152,128) ; 😀
+   RLANG+9      W - Line contains a CONTROL (non-graphic) character.
+
+C0RGHLT        * *  22 Lines,  842 Bytes, Checksum: B1700739
+C0RGHLT  ;C0RG/WorldVistA - RG HEALTH operation;Apr 11, 2026
+   C0RGHLT      S - First line of routine violates the SAC.
+
+C0RGHTTP        * *  15 Lines,  557 Bytes, Checksum: B261539
+C0RGHTTP ;C0RG/WorldVistA - Outbound HTTP to C0FHIR (placeholder);Apr 03, 2026
+   C0RGHTTP     S - First line of routine violates the SAC.
+PING(ERR) ; $$ — test FHIR metadata GET; Return 1=ok 0=fail; ERR by ref message
+   PING         W - Line contains a CONTROL (non-graphic) character.
+GET(URL,OUTG,ERR) --
+          ; $$ — GET URL, store body in ^(OUTG) global array; Return 1/0
+   GET          W - Line contains a CONTROL (non-graphic) character.
+
+C0RGJSNE        * *  174 Lines,  7147 Bytes, Checksum: B33106621
+C0RGJSNE ;C0RG/WorldVistA - Fast JSON encode (vendored XLFJSONE) ;Sep 13, 2026
+   C0RGJSNE     S - First line of routine violates the SAC.
+         ; in place (VA Directive 6402). Vendored because upstream's CONCAT —
+   C0RGJSNE+4   W - Line contains a CONTROL (non-graphic) character.
+
+C0RGORD        * *  195 Lines,  7533 Bytes, Checksum: B55418040
+C0RGORD  ;C0RG/WorldVistA - RG ORDERS bridge to OROS;May 09, 2026
+   C0RGORD      S - First line of routine violates the SAC.
+   LIST+9       F - Reference to routine '^OROS'. That isn't in this UCI.
+   ACTIONONLY+9 F - Reference to routine '^OROS'. That isn't in this UCI.
+   ACTIONONLY+11F - Reference to routine '^OROSACTION'. That isn't in this UCI.
+
+C0RGPAR        * *  149 Lines,  4519 Bytes, Checksum: B19296712
+C0RGPAR  ;C0RG/WorldVistA - Package parameters (FHIR base, flags);Apr 16, 2026
+   C0RGPAR      S - First line of routine violates the SAC.
+
+C0RGPAT        * *  165 Lines,  5384 Bytes, Checksum: B26950378
+C0RGPAT  ;C0RG/WorldVistA - RG PAT SEARCH;Apr 13, 2026
+   C0RGPAT      S - First line of routine violates the SAC.
+
+C0RGREQ        * *  56 Lines,  1997 Bytes, Checksum: B5505334
+C0RGREQ  ;C0RG/WorldVistA - Request envelope parse (JSON);Apr 10, 2026
+   C0RGREQ      S - First line of routine violates the SAC.
+
+C0RGRES        * *  158 Lines,  5545 Bytes, Checksum: B26858398
+C0RGRES  ;C0RG/WorldVistA - Response envelope build (JSON);Apr 11, 2026
+   C0RGRES      S - First line of routine violates the SAC.
+         ; fromlvn cannot walk ^TMP — copy RES to a local, encode local→local
+   OK+12        W - Line contains a CONTROL (non-graphic) character.
+         ; Prior ENCODEB/FITCOUNT path — must be stamped before envelope encode
+   PARTIAL+7    W - Line contains a CONTROL (non-graphic) character.
+
+C0RGSE        * *  85 Lines,  2801 Bytes, Checksum: B9971941
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 15
+
+C0RGSE        * *  85 Lines,  2801 Bytes, Checksum: B9971941
+C0RGSE   ;C0RG/WorldVistA - Setup RPCs, option, and parameters;Apr 13, 2026
+   C0RGSE       S - First line of routine violates the SAC.
+
+C0RGTER        * *  39 Lines,  1558 Bytes, Checksum: B4463262
+C0RGTER  ;C0RG/WorldVistA - Terminology operations ;May 26, 2026
+   C0RGTER      S - First line of routine violates the SAC.
+
+C0RGUGT        * *  32 Lines,  1184 Bytes, Checksum: B2576591
+C0RGUGT  ;C0RG/WorldVistA - RG USER CTX GET;Apr 13, 2026
+   C0RGUGT      S - First line of routine violates the SAC.
+
+C0RGUST        * *  29 Lines,  1121 Bytes, Checksum: B3299157
+C0RGUST  ;C0RG/WorldVistA - RG USER CTX SET;Apr 13, 2026
+   C0RGUST      S - First line of routine violates the SAC.
+
+C0RGVER        * *  13 Lines,  331 Bytes, Checksum: B57570
+C0RGVER  ;C0RG/WorldVistA - Version and build constants;Apr 03, 2026
+   C0RGVER      S - First line of routine violates the SAC.
+
+C0RGWBS        * *  80 Lines,  2769 Bytes, Checksum: B9929947
+C0RGWBS  ; VEHU/Codex - Reminder WriteBack save graph API shim ;May 09, 2026
+   C0RGWBS      S - First line of routine violates the SAC.
+
+C0RGWEB        * *  78 Lines,  3104 Bytes, Checksum: B7937492
+C0RGWEB  ; VEHU/Codex - HTTP bridge for rehmp C0RG operations ;Apr 11, 2026
+   C0RGWEB      S - First line of routine violates the SAC.
+   wsRehmp      S - Violates VA programming standards.
+
+C0RGWRT        * *  40 Lines,  1936 Bytes, Checksum: B7311833
+C0RGWRT  ;C0RG/WorldVistA - PATIENT.FHIR.WRITE clinical write bridge;Sep 09, 2026
+   C0RGWRT      S - First line of routine violates the SAC.
+
+C0RGZYEN        * *  87 Lines,  2808 Bytes, Checksum: B7481896
+C0RGZYEN ;C0RG/WorldVistA - YottaDB ZYENCODE/ZYDECODE encode path ;Sep 27, 2026
+   C0RGZYEN     S - First line of routine violates the SAC.
+         ; only — set ENCODER=ZYENCODE. Do not treat output as FHIR-identical.
+   C0RGZYEN+6   W - Line contains a CONTROL (non-graphic) character.
+         ; ENCODEZY(root,dest,err) — same call shape as ENCODE^C0RGFENC
+   C0RGZYEN+8   W - Line contains a CONTROL (non-graphic) character.
+         ; DECODEZY(dest,src,err)  — ZYDECODE dest=src (src is chunked JSON tree)
+   C0RGZYEN+9   W - Line contains a CONTROL (non-graphic) character.
+         ; Work copy: reindex 1-based lists → 0-based so ZYENCODE emits JSON arrays.
+   ENCODEZY+8   W - Line contains a CONTROL (non-graphic) character.
+         ZYENCODE @C0FARG
+   ENCODEZY+14  F - Non-standard (Undefined) 'Z' command.
+         D FAIL^C0RGFENC(XUERR,"zyencode-trap:"_$E($ZS,1,160))
+   ZYENCFAIL+2  S - Non-standard $Z special variable used.
+         ZYDECODE @C0FARG
+   DECODEZY+11  F - Non-standard (Undefined) 'Z' command.
+         D FAIL^C0RGFENC(XUERR,"zydecode-trap:"_$E($ZS,1,160))
+   ZYDECFAIL+2  S - Non-standard $Z special variable used.
+         ZYENCODE C0ZB=C0ZA
+   READY+6      F - Non-standard (Undefined) 'Z' command.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 16
+
+C0RGZYFX        * *  115 Lines,  3970 Bytes, Checksum: B15579910
+C0RGZYFX ;C0RG/WorldVistA - ZYENCODE FHIR-array normalize ;Sep 28, 2026
+   C0RGZYFX     S - First line of routine violates the SAC.
+         ;   - 1-based M lists → JSON objects {"1":…,"2":…}
+   C0RGZYFX+4   W - Line contains a CONTROL (non-graphic) character.
+         ;   - 0-based M lists → JSON arrays […,…]
+   C0RGZYFX+5   W - Line contains a CONTROL (non-graphic) character.
+         ;   deep-copy not required — call on a work local; reindexes contiguous
+   C0RGZYFX+12  W - Line contains a CONTROL (non-graphic) character.
+         ; XUROOT is a name (e.g. "C0RZYB"), not a value — walk that name.
+   PREP+3       W - Line contains a CONTROL (non-graphic) character.
+         ; Leaf / node value: plain "true"/"false" → XLFJSON boolean markers.
+   WALK+2       W - Line contains a CONTROL (non-graphic) character.
+         ; the bare words — normalize here so ZYENCODE matches.
+   WALK+5       W - Line contains a CONTROL (non-graphic) character.
+SHIFT0(NA) --
+          ; Move @(1)..@(n) → @(0)..@(n-1)
+   SHIFT0       W - Line contains a CONTROL (non-graphic) character.
+         K J S C0FARG="J=B" 
+   TEST+14      W - Blank(s) at end of line.
+
+C0TSWS        * *  384 Lines,  14178 Bytes, Checksum: B178971959
+C0TSWS   ;GPL-VistA Terminology Server Web Services ; 21 Mar 2016  10:23 PM
+   C0TSWS       S - First line of routine violates the SAC.
+         I FORMAT="json" S HTTPRSP("mime")="application/json" D WSCODEJ^C0TSWSU(RTN,.CLROOT) Q
+   wsCDLIST+65  F - Block structure mismatch.
+         I FORMAT="json" S HTTPRSP("mime")="application/json" D WSCODEJ^C0TSWSU(RTN,.CLROOT) Q
+   wsSUBLST+68  F - Block structure mismatch.
+   wsCDLIST     S - Violates VA programming standards.
+   wsCDSETS     S - Violates VA programming standards.
+   wsCODE       S - Violates VA programming standards.
+   wsCON        S - Violates VA programming standards.
+   wsSUBLST     S - Violates VA programming standards.
+   wsCON+19     F - Reference to routine '^C0TSFM'. That isn't in this UCI.
+   wsCODE+18    F - Reference to routine '^C0TSFM'. That isn't in this UCI.
+   wsCDSETS+25  F - Reference to routine '^C0TSWSD'. That isn't in this UCI.
+   wsCDSETS+52  F - Reference to routine '^C0TSWSD'. That isn't in this UCI.
+   wsSUBLST+33  F - Reference to routine '^C0TSWSD'. That isn't in this UCI.
+   wsCDLIST+28  F - Reference to routine '^C0TSWSD'. That isn't in this UCI.
+
+C0TSWSU        * *  608 Lines,  21447 Bytes, Checksum: B450347859
+C0TSWSU  ; GPL - Utilities for C0TS; 7/4/15 6:03pm
+   C0TSWSU      S - First line of routine violates the SAC.
+         ZWR GPL
+   TESTADD+4    F - Non-standard (Undefined) 'Z' command.
+         ZWR GHTML
+   TESTHTML+9   F - Non-standard (Undefined) 'Z' command.
+         . . . b:$g(@out@(l,m,n))'=""
+   peel+26      S - Break command used.
+WSCDSETJ(RTN,SETS) --
+          ; JSON — codeset list; SETS passed by .SETS
+   WSCDSETJ     W - Line contains a CONTROL (non-graphic) character.
+         Q "{"_"""id"":"_$$JSTR^C0TSWSU(ID)_",""name"":"_$$JSTR^C0TSWSU(SETS(II,"name"))_",""text"":"_$$JSTR^C0TSWSU(SETS(II,"text")
+          )_",""codelist"":"_$$JSTR^C0TSWSU(SETS(II,"url"))_",""version"":"_$$JSTR^C0TSWSU(ZV)_",""status"":"_$$JSTR^C0TSWSU("IHS Or
+          iginal")_",""quantity"":"_QTY_",""subsets"":"_SB_"}"
+   G1SETJ+11    S - Line is longer than 245 bytes.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 17
+
+C0TSWSU        * *  608 Lines,  21447 Bytes, Checksum: B450347859
+         . D SET1L^C0TSWSU(RTN,"<row><code>"_$$XESC^C0TSWSU($G(@R@(II,"code")))_"</code><term>"_$$XESC^C0TSWSU($G(@R@(II,"term")))_"
+          </term><conceptId>"_$$XESC^C0TSWSU($G(@R@(II,"conceptid")))_"</conceptId><concept>"_$$XESC^C0TSWSU($G(@R@(II,"concept")))_
+          "</concept></row>")
+   WSCODLXML+9  S - Line is longer than 245 bytes.
+                S - Routine exceeds SACC maximum size of 20000 (21447).
+                S - Routine code exceeds SACC maximum size of 15000 (17783).
+   listm        S - Violates VA programming standards.
+   mkxpath      S - Violates VA programming standards.
+   oneout       S - Violates VA programming standards.
+   peel         S - Violates VA programming standards.
+   show         S - Violates VA programming standards.
+   shrink       S - Violates VA programming standards.
+   tree         S - Violates VA programming standards.
+   G1SETJ+3     F - Reference to routine '^C0TSWSD'. That isn't in this UCI.
+
+SYNAUDIT        * *  153 Lines,  5897 Bytes, Checksum: B38905331
+PKG      ; PACKAGE (#9.4) — primary KIDS registration
+   PKG          W - Line contains a CONTROL (non-graphic) character.
+         . D WLIN("PACKAGE",NM_" — NOT in PACKAGE (#9.4). KIDS install likely absent or name differs.")
+   PKG+5        W - Line contains a CONTROL (non-graphic) character.
+         I 'SHOWN W !,"INSTALL",?15,": (no matching ^XPD(9.7) rows — empty file or different install names)"
+   KIDSIX+9     W - Line contains a CONTROL (non-graphic) character.
+         I '$D(^SYN) D WLIN("^SYN","root global UNDEFINED — KIDS merge not done") QUIT
+   GLOB+1       W - Line contains a CONTROL (non-graphic) character.
+         I '$D(^SYN("2002.030")) D WLIN("2002.030","UNDEFINED — POSTSYN merge likely incomplete") QUIT
+   GLOB+3       W - Line contains a CONTROL (non-graphic) character.
+         . D ERR("OS5 installer not run: missing ^SYN(""2002.030"",""sct2os5"",""direct"") — run LOADOS5^SYNOS5LD (e.g. D EN^SYNGB
+          LLD)")
+   OS5CHK+5     W - Line contains a CONTROL (non-graphic) character.
+         . D ERR("SYNOS5LD not in UCI — OS5 loader routine missing; install SYN repo routines then D EN^SYNGBLLD")
+   OS5CHK+7     W - Line contains a CONTROL (non-graphic) character.
+         I C<1 D ERR("OS5 installer produced zero direct mappings — LOADOS5^SYNOS5LD did not populate sct2os5") QUIT
+   OS5CHK+10    W - Line contains a CONTROL (non-graphic) character.
+         I C<MINOS5 D ERR("OS5 map incomplete: "_C_" direct mappings (minimum "_MINOS5_" expected) — re-run EN^SYNGBLLD or refresh
+           SYNOS5D* / regenerate OS5 map") QUIT
+   OS5CHK+11    W - Line contains a CONTROL (non-graphic) character.
+         I $D(^SYN("2002.030",SUB)) D WLIN(SUB,"present — "_LBL) QUIT
+   MAPFLAG+1    W - Line contains a CONTROL (non-graphic) character.
+         D WLIN(SUB,"MISSING — "_LBL)
+   MAPFLAG+2    W - Line contains a CONTROL (non-graphic) character.
+         I '$L($T(setroot^SYNWD)) D WLIN("SYNWD","not loaded — skip graph probe") QUIT
+   GRAPHS+1     W - Line contains a CONTROL (non-graphic) character.
+         I ROOT="" D WLIN("graph:"_GNAM,"setroot empty — "_LBL) QUIT
+   GROOT+3      W - Line contains a CONTROL (non-graphic) character.
+         I SUB'="" D WLIN("graph:"_GNAM,"subscripts at "_ROOT_" — "_LBL) QUIT
+   GROOT+5      W - Line contains a CONTROL (non-graphic) character.
+         D WLIN("graph:"_GNAM,"no subscripts at "_ROOT_" — "_LBL)
+   GROOT+6      W - Line contains a CONTROL (non-graphic) character.
+         I EC W !,"*** ",EC," ERROR(S) — fix OS5 / install before relying on Synthea encounter mapping. ***",!
+   SUMMARY+4    W - Line contains a CONTROL (non-graphic) character.
+
+SYNBSTS1        * *  128 Lines,  4402 Bytes, Checksum: B23719108
+SYNBSTS1 ;ven/gpl - fhir loader utilities ;2018-08-17  3:22 PM
+   SYNBSTS1     S - First line of routine violates the SAC.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 18
+
+SYNBSTS1        * *  128 Lines,  4402 Bytes, Checksum: B23719108
+   count        S - Violates VA programming standards.
+   grsct2icd10  S - Violates VA programming standards.
+   grsct2icd9   S - Violates VA programming standards.
+   match        S - Violates VA programming standards.
+   matchbsts    S - Violates VA programming standards.
+   matchbsts+34 F - Reference to routine '^C0TSUTL'. That isn't in this UCI.
+   matchbsts+17 F - Reference to routine '^C0TSUTL'. That isn't in this UCI.
+
+SYNCSV        * *  236 Lines,  7697 Bytes, Checksum: B48623252
+SYNCSV    ;ven/gpl-write dialog: csv processing ;2018-02-06T21:47Z
+   SYNCSV       S - First line of routine violates the SAC.
+   csv2graph    S - Violates VA programming standards.
+   delim        S - Violates VA programming standards.
+   eor          S - Violates VA programming standards.
+   index        S - Violates VA programming standards.
+   prune        S - Violates VA programming standards.
+   rename       S - Violates VA programming standards.
+   wellformed   S - Violates VA programming standards.
+   SYNWDlim     S - Lower/Mixed case Variable name used.
+
+SYNDHP61        * *  535 Lines,  19734 Bytes, Checksum: B287396868
+SYNDHP61 ; Write To VistA ;5/4/18  10:43
+   SYNDHP61     S - First line of routine violates the SAC.
+         ; 59621000). Fail the problem row if still unmapped — do not file garbage ICD.
+   PROBFDA+11   W - Line contains a CONTROL (non-graphic) character.
+SCT2ICD(SCT) --
+          ; $$ - SNOMED CT → ICD-10-CM code (never R69)
+   SCT2ICD      W - Line contains a CONTROL (non-graphic) character.
+         ; ^SYN sct2icd tables → explicit HTN/DM → Lexicon VUID 5217693.
+   SCT2ICD+2    W - Line contains a CONTROL (non-graphic) character.
+         ..; P1a/P1b: shared SCT2ICD (tables/C0FWCON/Lexicon) — never file R69 POV
+   ENCTUPD+38   W - Line contains a CONTROL (non-graphic) character.
+
+SYNDHP62        * *  565 Lines,  21134 Bytes, Checksum: B321043553
+                S - Routine exceeds SACC maximum size of 20000 (21134).
+                S - Routine code exceeds SACC maximum size of 15000 (15588).
+
+SYNDHP69        * *  111 Lines,  3352 Bytes, Checksum: B7701192
+SYNDHP69 ;AFHIL-DHP/fjf/art - HealthConcourse - Common Utility Functions ;2019-10-17  11:16 AM
+   SYNDHP69     S - First line of routine violates the SAC.
+         K ^%webhttp("log")
+   LOGRST+4     W - Invalid global variable name.
+   TEST         F - Reference to routine '^%ut'. That isn't in this UCI.
+   T1+4         F - Reference to routine '^%ut'. That isn't in this UCI.
+
+SYNDHP91        * *  215 Lines,  7587 Bytes, Checksum: B44208923
+SYNDHP91 ;DHP/fjf - HealthConcourse - Write care plans to VistA ;11/07/2018
+   SYNDHP91     S - First line of routine violates the SAC.
+
+SYNFALG        * *  302 Lines,  12049 Bytes, Checksum: B137297941
+SYNFALG  ;ven/gpl - fhir loader utilities ;2019-06-21  3:40 PM
+   SYNFALG      S - First line of routine violates the SAC.
+         . ; VA payloads may use FileMan ptr e.g. 125;GMRD(120.82, — use IEN for GMR lookup
+   wsIntakeAllergy+68
+                W - Line contains a CONTROL (non-graphic) character.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 19
+
+SYNFALG        * *  302 Lines,  12049 Bytes, Checksum: B137297941
+   importAllergyS - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeAllergy
+                S - Violates VA programming standards.
+
+SYNFALG2        * *  252 Lines,  9080 Bytes, Checksum: B63968388
+SYNFALG2 ;ven/gpl - fhir loader utilities ; 2/20/18 4:11am
+   SYNFALG2     S - First line of routine violates the SAC.
+   log          S - Violates VA programming standards.
+   synvuid      S - Lower/Mixed case Variable name used.
+   synvuid(1    S - Lower/Mixed case Variable name used.
+   synvuid(2    S - Lower/Mixed case Variable name used.
+   TADDMEDADR1+3F - Reference to routine '^%ut'. That isn't in this UCI.
+   TEST         F - Reference to routine '^%ut'. That isn't in this UCI.
+
+SYNFAPT        * *  213 Lines,  8116 Bytes, Checksum: B75964446
+SYNFAPT  ;ven/gpl - fhir loader utilities ;2018-08-17  3:25 PM
+   SYNFAPT      S - First line of routine violates the SAC.
+   importAppointment
+                S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeAppointment
+                S - Violates VA programming standards.
+
+SYNFCP        * *  463 Lines,  18860 Bytes, Checksum: B357902206
+SYNFCP   ;ven/gpl - fhir loader utilities ;Aug 15, 2019@14:28:47
+   SYNFCP       S - First line of routine violates the SAC.
+         . . i $g(DEBUG)=1 ZWR RETSTA
+   wsIntakeCareplan+336
+                F - Non-standard (Undefined) 'Z' command.
+   importCarePlan
+                S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   skiplog      S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeCareplan
+                S - Violates VA programming standards.
+
+SYNFENC        * *  482 Lines,  20208 Bytes, Checksum: B371277198
+SYNFENC  ;ven/gpl - fhir loader utilities ;Aug 15, 2019@13:57:48
+   SYNFENC      S - First line of routine violates the SAC.
+                S - Routine exceeds SACC maximum size of 20000 (20208).
+                S - Routine code exceeds SACC maximum size of 15000 (16473).
+   importEncounters
+                S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 20
+
+SYNFENC        * *  482 Lines,  20208 Bytes, Checksum: B371277198
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   retryEncounterTiuNotes
+                S - Violates VA programming standards.
+   skiplog      S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   visitIen     S - Violates VA programming standards.
+   wsIntakeEncounters
+                S - Violates VA programming standards.
+
+SYNFGR        * *  159 Lines,  6261 Bytes, Checksum: B47371315
+SYNFGR    ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFGR       S - First line of routine violates the SAC.
+   careplans    S - Violates VA programming standards.
+   careplanshf  S - Violates VA programming standards.
+   makecpmap    S - Violates VA programming standards.
+   makecpmaphf  S - Violates VA programming standards.
+   resources    S - Violates VA programming standards.
+
+SYNFHF        * *  161 Lines,  5323 Bytes, Checksum: B20953883
+SYNFHF    ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFHF       S - First line of routine violates the SAC.
+         I $D(ZERR) ZWR ZERR
+   UPDIE+9      F - Non-standard (Undefined) 'Z' command.
+
+SYNFHIR        * *  559 Lines,  21284 Bytes, Checksum: B435457327
+SYNFHIR  ;ven/gpl - fhir loader utilities ;2019-05-30  6:02 PM
+   SYNFHIR      S - First line of routine violates the SAC.
+wsReplayIntake(RTN,FILTER) --
+          ; GET replayIntake?ien=&dfn= — rerun IMPORTFHIRDOMS from graph
+   wsReplayIntake
+                W - Line contains a CONTROL (non-graphic) character.
+         ; Query keys are typically lower-cased into FILTER — accept camelCase fallback for direct M callers.
+   wsReplayIntake+15
+                W - Line contains a CONTROL (non-graphic) character.
+wsShow(OUT,FILTER) --
+          ; GET showfhir — graph-stored intake JSON by ien / icn / dfn (optional type= resourceType)
+   wsShow       W - Line contains a CONTROL (non-graphic) character.
+         ; Registered as wsShow^SYNFHIR; must exist here — %webrsp dispatches by label name.
+   wsShow+1     W - Line contains a CONTROL (non-graphic) character.
+                S - Routine exceeds SACC maximum size of 20000 (21284).
+                S - Routine code exceeds SACC maximum size of 15000 (17275).
+   clearIndexes S - Violates VA programming standards.
+   fhir2graph   S - Violates VA programming standards.
+   get1FhirType S - Violates VA programming standards.
+   getEntry     S - Violates VA programming standards.
+   getIntakeFhirS - Violates VA programming standards.
+   indexFhir    S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   replayIntakeDomains
+                S - Violates VA programming standards.
+   setIndex     S - Violates VA programming standards.
+   triples      S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 21
+
+SYNFHIR        * *  559 Lines,  21284 Bytes, Checksum: B435457327
+   wsLoadStatus S - Violates VA programming standards.
+   wsPostFHIR   S - Violates VA programming standards.
+   wsReplayIntake
+                S - Violates VA programming standards.
+   wsShow       S - Violates VA programming standards.
+   synfiles     S - Lower/Mixed case Variable name used.
+   synfiles(    S - Lower/Mixed case Variable name used.
+   synjsonerror S - Lower/Mixed case Variable name used.
+   synjsonreturnS - Lower/Mixed case Variable name used.
+   synmask      S - Lower/Mixed case Variable name used.
+   synmask("*.json"
+                S - Lower/Mixed case Variable name used.
+   synreturn    S - Lower/Mixed case Variable name used.
+   synreturn("allergyStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("apptStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("careplanStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("conditionsStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("dfn"
+                S - Lower/Mixed case Variable name used.
+   synreturn("encountersStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("icn"
+                S - Lower/Mixed case Variable name used.
+   synreturn("ien"
+                S - Lower/Mixed case Variable name used.
+   synreturn("immunizationsStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("labsStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("loadMessage"
+                S - Lower/Mixed case Variable name used.
+   synreturn("medsStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("panelsStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("proceduresStatus"
+                S - Lower/Mixed case Variable name used.
+   synreturn("vitalsStatus"
+                S - Lower/Mixed case Variable name used.
+   wsShow+14    F - Reference to routine '^SYNJSON'. That isn't in this UCI.
+
+SYNFHIR2        * *  97 Lines,  3729 Bytes, Checksum: B2499327
+SYNFHIR2 ;ven/gpl - fhir loader utilities ;2019-05-30  6:02 PM
+   SYNFHIR2     S - First line of routine violates the SAC.
+TEST1()  
+   TEST1        W - Null line (no commands or comment).
+         ZWR g
+   TEST1+5      F - Non-standard (Undefined) 'Z' command.
+   isLoaded     S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 22
+
+SYNFHIR2        * *  97 Lines,  3729 Bytes, Checksum: B2499327
+   SYNFARY+17   F - Reference to routine '^C0XF2N'. That isn't in this UCI.
+   TEST1+4      F - Reference to routine '^C0XGET1'. That isn't in this UCI.
+
+SYNFHIRU        * *  377 Lines,  14064 Bytes, Checksum: B200695118
+SYNFHIRU ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFHIRU     S - First line of routine violates the SAC.
+         ; already filed — replaying it would duplicate clinical data (proven on a
+   C0FWLD+6     W - Line contains a CONTROL (non-graphic) character.
+   bundleId     S - Violates VA programming standards.
+   clearIndexes S - Violates VA programming standards.
+   getEntry     S - Violates VA programming standards.
+   indexFhir    S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   setIndex     S - Violates VA programming standards.
+   transactionLoad
+                S - Violates VA programming standards.
+   triples      S - Violates VA programming standards.
+   wsLoadStatus S - Violates VA programming standards.
+   wsUpdatePatient
+                S - Violates VA programming standards.
+
+SYNFIMM        * *  225 Lines,  8841 Bytes, Checksum: B86335421
+SYNFIMM  ;ven/gpl - fhir loader utilities ;Aug 15, 2019@15:21:45
+   SYNFIMM      S - First line of routine violates the SAC.
+   importImmu   S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeImmu S - Violates VA programming standards.
+
+SYNFLAB        * *  394 Lines,  15972 Bytes, Checksum: B242628459
+SYNFLAB  ;ven/gpl - fhir loader utilities ;2018-05-08  4:23 PM
+   SYNFLAB      S - First line of routine violates the SAC.
+   fail         S - Violates VA programming standards.
+   importLabs   S - Violates VA programming standards.
+   labsum       S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   loinc2sct    S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   wsIntakeLabs S - Violates VA programming standards.
+
+SYNFMED        * *  601 Lines,  20468 Bytes, Checksum: B235865291
+                S - Routine exceeds SACC maximum size of 20000 (20468).
+   TEST         F - Reference to routine '^%ut'. That isn't in this UCI.
+
+SYNFMED2        * *  260 Lines,  9853 Bytes, Checksum: B106032508
+SYNFMED2        ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFMED2     S - First line of routine violates the SAC.
+         zwrite table
+   medsum+28    F - Non-standard (Undefined) 'Z' command.
+         zwrite notloaded
+   medsum+29    F - Non-standard (Undefined) 'Z' command.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 23
+
+SYNFMED2        * *  260 Lines,  9853 Bytes, Checksum: B106032508
+   importMeds   S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   medsum       S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeMeds S - Violates VA programming standards.
+   sys          S - Lower/Mixed case Variable name used.
+
+SYNFMEDT        * *  332 Lines,  9940 Bytes, Checksum: B73289095
+   T4+9         F - Reference to routine '^%ut'. That isn't in this UCI.
+   T0+1         F - Reference to routine '^%ut'. That isn't in this UCI.
+   SYNFMEDT+17  F - Reference to routine '^%ut'. That isn't in this UCI.
+   T2+5         F - Reference to routine '^%ut'. That isn't in this UCI.
+
+SYNFPAN        * *  473 Lines,  18901 Bytes, Checksum: B115764848
+SYNFPAN  ;ven/gpl - fhir loader utilities ;2018-05-08  4:23 PM
+   SYNFPAN      S - First line of routine violates the SAC.
+         ; panel — 2 of 316 entries processed on the iris lane, silent stop.
+   wsIntakePanels+11
+                W - Line contains a CONTROL (non-graphic) character.
+ONELAB(MISCARY,json,ien,zj,jlog,eval,lablog,callbak,atomdisp) --
+          
+   ONELAB       W - Null line (no commands or comment).
+   fail         S - Violates VA programming standards.
+   importPanels S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   panelsum     S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   wsIntakePanels
+                S - Violates VA programming standards.
+                F - Call to this MISSING LABEL $$PMEM^ISIIMPU7
+
+SYNFPAT        * *  498 Lines,  20843 Bytes, Checksum: B222037992
+SYNFPAT  ;ven/gpl - fhir loader utilities ;2018-05-08  4:18 PM
+   SYNFPAT      S - First line of routine violates the SAC.
+                S - Routine exceeds SACC maximum size of 20000 (20843).
+   applyMpiIcn  S - Violates VA programming standards.
+   deriveCode   S - Violates VA programming standards.
+   fhirIcnNumericBase
+                S - Violates VA programming standards.
+   fixicn1      S - Violates VA programming standards.
+   fixindex1    S - Violates VA programming standards.
+   genAllIcns   S - Violates VA programming standards.
+   icn          S - Violates VA programming standards.
+   importPatientS - Violates VA programming standards.
+   newIcn       S - Violates VA programming standards.
+   newIcn2      S - Violates VA programming standards.
+   patientEntryZntry
+                S - Violates VA programming standards.
+   patname      S - Violates VA programming standards.
+   patssn       S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 24
+
+SYNFPAT        * *  498 Lines,  20843 Bytes, Checksum: B222037992
+   ssnFromPatientGraph
+                S - Violates VA programming standards.
+   ssnout       S - Violates VA programming standards.
+   syntheaPidFromGraph
+                S - Violates VA programming standards.
+   sys          S - Lower/Mixed case Variable name used.
+
+SYNFPR2        * *  266 Lines,  10754 Bytes, Checksum: B127784673
+SYNFPR2  ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFPR2      S - First line of routine violates the SAC.
+   importConditions
+                S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeConditions
+                S - Violates VA programming standards.
+   fmAbatementDateTime
+                W - Invalid local variable name.
+   hl7AbatementDateTime
+                W - Invalid local variable name.
+
+SYNFPRB        * *  287 Lines,  11890 Bytes, Checksum: B154438055
+SYNFPRB  ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFPRB      S - First line of routine violates the SAC.
+   importConditions
+                S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeConditions
+                S - Violates VA programming standards.
+   fmAbatementDateTime
+                W - Invalid local variable name.
+   hl7AbatementDateTime
+                W - Invalid local variable name.
+
+SYNFPROC        * *  252 Lines,  9298 Bytes, Checksum: B96136786
+SYNFPROC ;ven/gpl - fhir loader utilities ;Aug 15, 2019@14:27:49
+   SYNFPROC     S - First line of routine violates the SAC.
+   importProcedures
+                S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   procsum      S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   testone      S - Violates VA programming standards.
+   wsIntakeProcedures
+                S - Violates VA programming standards.
+
+SYNFPUL        * *  372 Lines,  10283 Bytes, Checksum: B140857771
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 25
+
+SYNFPUL        * *  372 Lines,  10283 Bytes, Checksum: B140857771
+SYNFPUL  ;ven/gpl - fhir loader utilities ;2018-08-17  3:26 PM
+   SYNFPUL      S - First line of routine violates the SAC.
+   assemble     S - Violates VA programming standards.
+   getlol       S - Violates VA programming standards.
+   indexList    S - Violates VA programming standards.
+   indexLol     S - Violates VA programming standards.
+   load1list    S - Violates VA programming standards.
+   loadpats     S - Violates VA programming standards.
+   test1pat     S - Violates VA programming standards.
+   testpull     S - Violates VA programming standards.
+   wsLoadPat    S - Violates VA programming standards.
+   wsLol        S - Violates VA programming standards.
+   wsLol2       S - Violates VA programming standards.
+   wsPull       S - Violates VA programming standards.
+
+SYNFTIU        * *  336 Lines,  13143 Bytes, Checksum: B175144386
+SYNFTIU   ;ven/gpl - fhir loader utilities ;2018-08-17  3:27 PM
+   SYNFTIU      S - First line of routine violates the SAC.
+   importDocRefsS - Violates VA programming standards.
+   INTROOT+3    F - Reference to routine '^%wd'. That isn't in this UCI.
+
+SYNFTIUA        * *  292 Lines,  11719 Bytes, Checksum: B134250279
+SYNFTIUA ;ven/gpl - TIU note intake analysis ;2026-05-01
+   SYNFTIUA     S - First line of routine violates the SAC.
+
+SYNFUTL        * *  267 Lines,  8704 Bytes, Checksum: B71024597
+SYNFUTL  ;ven/gpl - fhir loader utilities ;2019-02-07  3:35 PM
+   SYNFUTL      S - First line of routine violates the SAC.
+         ; Numeric compact forms (avoid treating as YYYY-MM-DD — $e slices would be wrong)
+   FHIRISO2HL7+8W - Line contains a CONTROL (non-graphic) character.
+         . i in?8N q in_"000000"
+   FHIRISO2HL7+10
+                I - QUIT Command followed by only one space.
+         . i in?12N q in_"00"
+   FHIRISO2HL7+11
+                I - QUIT Command followed by only one space.
+         . i in?14N q in
+   FHIRISO2HL7+12
+                I - QUIT Command followed by only one space.
+         . q ""
+   FHIRISO2HL7+13
+                I - QUIT Command followed by only one space.
+         zwrite fhirrace
+   testAdb+4    F - Non-standard (Undefined) 'Z' command.
+         quit:where=0 ; this might not work for cur at the end of ln, please test
+   replace+2    I - QUIT Command followed by only one space.
+   replace+2    F - UNDEFINED COMMAND (rest of line not checked).
+ssn2icnBase(ssn) --
+          ; 10-digit MPI base (991.01) from SSN — deterministic across sites
+   ssn2icnBase  W - Line contains a CONTROL (non-graphic) character.
+   adb          S - Violates VA programming standards.
+   addArray     S - Violates VA programming standards.
+   addto        S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 26
+
+SYNFUTL        * *  267 Lines,  8704 Bytes, Checksum: B71024597
+   clearIndexes S - Violates VA programming standards.
+   dfn2icn      S - Violates VA programming standards.
+   dfn2ien      S - Violates VA programming standards.
+   fhirTfm      S - Violates VA programming standards.
+   fhirThl7     S - Violates VA programming standards.
+   genos5       S - Violates VA programming standards.
+   hex2dec      S - Violates VA programming standards.
+   icn2dfn      S - Violates VA programming standards.
+   icn2ien      S - Violates VA programming standards.
+   ien2dfn      S - Violates VA programming standards.
+   ien2icn      S - Violates VA programming standards.
+   ien2pid      S - Violates VA programming standards.
+   initPLD      S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   pid2icn      S - Violates VA programming standards.
+   replace      S - Violates VA programming standards.
+   setIndex     S - Violates VA programming standards.
+   setPLD       S - Violates VA programming standards.
+   ssn2icnBase  S - Violates VA programming standards.
+   testAdb      S - Violates VA programming standards.
+   testIcnGen   S - Violates VA programming standards.
+   testValueDex S - Violates VA programming standards.
+   urlEnd       S - Violates VA programming standards.
+   valueDex     S - Violates VA programming standards.
+   valueDex2    S - Violates VA programming standards.
+
+SYNFVIT        * *  295 Lines,  11759 Bytes, Checksum: B144233000
+SYNFVIT  ;ven/gpl - fhir loader utilities ;2018-05-08  4:23 PM
+   SYNFVIT      S - First line of routine violates the SAC.
+   importVitals S - Violates VA programming standards.
+   loadStatus   S - Violates VA programming standards.
+   log          S - Violates VA programming standards.
+   loinc2sct    S - Violates VA programming standards.
+   testall      S - Violates VA programming standards.
+   wsIntakeVitals
+                S - Violates VA programming standards.
+   systolic     S - Lower/Mixed case Variable name used.
+   systolic("units"
+                S - Lower/Mixed case Variable name used.
+   systolic("value"
+                S - Lower/Mixed case Variable name used.
+
+SYNGRAF        * *  174 Lines,  5730 Bytes, Checksum: B33762473
+SYNGRAF         ;ven/gpl - mash graph utilities ; 9/24/17 4:33pm
+   SYNGRAF      S - First line of routine violates the SAC.
+         zwr %yerr
+   purgegraph+11F - Non-standard (Undefined) 'Z' command.
+         zsy "python -m json.tool "_^%WHOME_"json.json > "_^%WHOME_"pretty-json.json"
+   beautify+4   F - Non-standard (Undefined) 'Z' command.
+         . if $get(@ary)="" quit ; not a string either
+   ary2file+4   I - QUIT Command followed by only one space.
+   ary2file+4   F - UNDEFINED COMMAND (rest of line not checked).
+file2ary(ary,dir,file) --
+          
+   file2ary     W - Null line (no commands or comment).
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 27
+
+SYNGRAF        * *  174 Lines,  5730 Bytes, Checksum: B33762473
+   addgraph     S - Violates VA programming standards.
+   ary2file     S - Violates VA programming standards.
+   beautify     S - Violates VA programming standards.
+   file2ary     S - Violates VA programming standards.
+   fromCache    S - Violates VA programming standards.
+   getThis      S - Violates VA programming standards.
+   insert2graph S - Violates VA programming standards.
+   nameThis     S - Violates VA programming standards.
+   purgegraph   S - Violates VA programming standards.
+   queryContext S - Violates VA programming standards.
+   queryTag     S - Violates VA programming standards.
+   rootOf       S - Violates VA programming standards.
+   setroot      S - Violates VA programming standards.
+   toCache      S - Violates VA programming standards.
+
+SYNGRAPH        * *  146 Lines,  5162 Bytes, Checksum: B23884133
+   SYNFGRAPH    W - First line label NOT routine name.
+SYNFGRAPH       ;ven/gpl - fhir loader utilities ;2018-08-17  3:26 PM
+   SYNFGRAPH    S - First line of routine violates the SAC.
+   covid        S - Violates VA programming standards.
+   getGraphMap  S - Violates VA programming standards.
+   graphmap     S - Violates VA programming standards.
+   index        S - Violates VA programming standards.
+   loincMap     S - Violates VA programming standards.
+
+SYNHTM        * *  48 Lines,  1544 Bytes, Checksum: B3047093
+%yottahtm ;gpl - agile web server ; 2/27/17 4:33pm
+   %yottahtm    S - First line of routine violates the SAC.
+   %yottahtm    S - Violates VA programming standards.
+         s rtn=$na(^tmp("kbaiwsai",$j))
+   toppage+4    W - Invalid global variable name.
+         
+   toppage+28   W - Null line (no commands or comment).
+   %yottahtm    S - Violates VA programming standards.
+   toppage      S - Violates VA programming standards.
+   toppage+7    F - Reference to routine '^%yottagr'. That isn't in this UCI.
+   toppage+22   F - Reference to routine '^%yottautl'. That isn't in this UCI.
+   toppage+3    F - Reference to routine '^%yottaweb'. That isn't in this UCI.
+
+SYNINIT        * *  344 Lines,  11035 Bytes, Checksum: B97424199
+   TESTHL+7     F - Reference to routine '^%ut'. That isn't in this UCI.
+   TESTPROV+5   F - Reference to routine '^%ut'. That isn't in this UCI.
+   TEST         F - Reference to routine '^%ut'. That isn't in this UCI.
+
+SYNLABFX        * *  174 Lines,  5910 Bytes, Checksum: B42722156
+SYNLABFX ;ven/gpl - lab setup audit/fix utilities ;2026-03-11
+   SYNLABFX     S - First line of routine violates the SAC.
+   accSub       S - Violates VA programming standards.
+   addLog       S - Violates VA programming standards.
+   audit        S - Violates VA programming standards.
+   ensureAcc    S - Violates VA programming standards.
+   ensureSample S - Violates VA programming standards.
+   findTest     S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 28
+
+SYNLABFX        * *  174 Lines,  5910 Bytes, Checksum: B42722156
+   fix          S - Violates VA programming standards.
+   labText      S - Violates VA programming standards.
+   mapped       S - Violates VA programming standards.
+   override     S - Violates VA programming standards.
+   pickSample   S - Violates VA programming standards.
+   run          S - Violates VA programming standards.
+
+SYNLINIT        * *  534 Lines,  16050 Bytes, Checksum: B177228782
+SYNLINIT ; ven/lgc - Initialize Lab in a new VistA instance ; 10/16/18 10:50am
+   SYNLINIT     S - First line of routine violates the SAC.
+BLDKBAP  K ^KBAP("LABARR");
+   BLDKBAP      F - Invalid or wrong number of arguments to a function.
+   BLDKBAP      W - Invalid local variable name.
+   DispTestWithLOINC
+                S - Violates VA programming standards.
+   FindAccAreaAndSiteSpec
+                S - Violates VA programming standards.
+   GetProperty  S - Violates VA programming standards.
+   SchedRolloverS - Violates VA programming standards.
+   SetAccessionIDs
+                S - Violates VA programming standards.
+   ShowAccAreaSiteSpec
+                S - Violates VA programming standards.
+   LabAccArea64061ien
+                W - Invalid local variable name.
+   LabElectronicCodesIEN
+                W - Invalid local variable name.
+   LabLoincComponentName
+                W - Invalid local variable name.
+   LabLoincShortName
+                W - Invalid local variable name.
+   LoincFullySpecifiedName
+                W - Invalid local variable name.
+
+SYNOS5D1        * *  210 Lines,  11042 Bytes, Checksum: B121288267
+SYNOS5D1 ; ven/gpl - generated sct2os5 data ;2026-03-15
+   SYNOS5D1     S - First line of routine violates the SAC.
+
+SYNOS5D2        * *  210 Lines,  11594 Bytes, Checksum: B131016717
+SYNOS5D2 ; ven/gpl - generated sct2os5 data ;2026-03-15
+   SYNOS5D2     S - First line of routine violates the SAC.
+
+SYNOS5D3        * *  210 Lines,  11384 Bytes, Checksum: B123537230
+SYNOS5D3 ; ven/gpl - generated sct2os5 data ;2026-03-15
+   SYNOS5D3     S - First line of routine violates the SAC.
+
+SYNOS5D4        * *  211 Lines,  12195 Bytes, Checksum: B139509469
+SYNOS5D4 ; ven/gpl - generated sct2os5 data ;2026-03-15
+   SYNOS5D4     S - First line of routine violates the SAC.
+
+SYNOS5D5        * *  210 Lines,  13735 Bytes, Checksum: B165810232
+SYNOS5D5 ; ven/gpl - generated sct2os5 data ;2026-03-15
+   SYNOS5D5     S - First line of routine violates the SAC.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 29
+
+SYNOS5D6        * *  50 Lines,  3259 Bytes, Checksum: B17431776
+SYNOS5D6 ; ven/gpl - generated sct2os5 data ;2026-03-15
+   SYNOS5D6     S - First line of routine violates the SAC.
+
+SYNOS5LD        * *  57 Lines,  2081 Bytes, Checksum: B5878749
+SYNOS5LD ; ven/gpl - load generated sct2os5 map into ^SYN ;2026-03-15
+   SYNOS5LD     S - First line of routine violates the SAC.
+
+SYNOS5PT        * *  90 Lines,  2997 Bytes, Checksum: B10185229
+SYNOS5PT ; ven/gpl - populate OS5 entries in file 81 ;2026-03-15
+   SYNOS5PT     S - First line of routine violates the SAC.
+
+SYNQLDM        * *  510 Lines,  21891 Bytes, Checksum: B244488810
+                S - Routine exceeds SACC maximum size of 20000 (21891).
+                S - Routine code exceeds SACC maximum size of 15000 (15963).
+
+SYNVPR        * *  517 Lines,  14525 Bytes, Checksum: B238388854
+   gen          S - Violates VA programming standards.
+   gen2         S - Violates VA programming standards.
+   listm        S - Violates VA programming standards.
+   oneout       S - Violates VA programming standards.
+   show         S - Violates VA programming standards.
+   tree         S - Violates VA programming standards.
+   wsGLOBAL     S - Violates VA programming standards.
+   wsGtree      S - Violates VA programming standards.
+   wsVPR        S - Violates VA programming standards.
+   CCRXML+3     F - Reference to routine '^C0CCCR'. That isn't in this UCI.
+   LABS+3       F - Reference to routine '^C0CLABS'. That isn't in this UCI.
+   SMART+4      F - Reference to routine '^C0SMART'. That isn't in this UCI.
+   CCDA+3       F - Reference to routine '^KBAICDA'. That isn't in this UCI.
+   GET2+3       F - Reference to routine '^KBAINHIN'. That isn't in this UCI.
+   VPRM+5       F - Reference to routine '^SYNVPRE'. That isn't in this UCI.
+   wsGtree+19   F - Reference to routine '^VWXPAT'. That isn't in this UCI.
+   wsGtree+20   F - Reference to routine '^VWXPAT'. That isn't in this UCI.
+
+SYNWD        * *  197 Lines,  6711 Bytes, Checksum: B26809659
+SYNWD        ;ven/gpl - mash graph utilities ; 9/24/17 4:33pm
+   SYNWD        S - First line of routine violates the SAC.
+file2ary(ary,dir,file) --
+          
+   file2ary     W - Null line (no commands or comment).
+   addgraph     S - Violates VA programming standards.
+   ary2file     S - Violates VA programming standards.
+   beautify     S - Violates VA programming standards.
+   csv2graph    S - Violates VA programming standards.
+   delim        S - Violates VA programming standards.
+   file2ary     S - Violates VA programming standards.
+   fromCache    S - Violates VA programming standards.
+   getThis      S - Violates VA programming standards.
+   insert2graph S - Violates VA programming standards.
+   nameThis     S - Violates VA programming standards.
+   prune        S - Violates VA programming standards.
+   purgegraph   S - Violates VA programming standards.
+   queryContext S - Violates VA programming standards.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 30
+
+SYNWD        * *  197 Lines,  6711 Bytes, Checksum: B26809659
+   queryTag     S - Violates VA programming standards.
+   rootOf       S - Violates VA programming standards.
+   setroot      S - Violates VA programming standards.
+   toCache      S - Violates VA programming standards.
+   wellformed   S - Violates VA programming standards.
+   addgraph+2   F - Reference to routine '^%wd'. That isn't in this UCI.
+   purgegraph+2 F - Reference to routine '^%wd'. That isn't in this UCI.
+   rootOf+2     F - Reference to routine '^%wd'. That isn't in this UCI.
+   setroot+2    F - Reference to routine '^%wd'. That isn't in this UCI.
+   insert2graph+2
+                F - Reference to routine '^%wd'. That isn't in this UCI.
+
+SYNWEBRG        * *  236 Lines,  11750 Bytes, Checksum: B113094255
+SYNWEBRG ; VEHU/Codex - Register SYN + C0FHIR HTTP routes in ^%web(17.6001)
+   SYNWEBRG     S - First line of routine violates the SAC.
+         ; NOTE: choose the entry point with $SELECT, not IF/ELSE around addService —
+   LOADDEF+2    W - Line contains a CONTROL (non-graphic) character.
+   EN+18        F - Reference to routine '^C0AWEB'. That isn't in this UCI.
+
+SYNWEBUT        * *  399 Lines,  15231 Bytes, Checksum: B166842273
+         ;
+   SYNWEBUT+2   S - 2nd line of routine violates the SAC.
+         I $D(@ROOT)#2 S SIZE=$ZL(@ROOT)
+   REFSIZEGTM+1 S - Non-standard $Z function used.
+   REFSIZEGTM+1 F - Undefined Function.
+         F  S ROOT=$Q(@ROOT) Q:ROOT=""  Q:($NA(@ROOT,OL)'=$NA(@ORIG,OL))  S SIZE=SIZE+$ZL(@ROOT)
+   REFSIZEGTM+4 S - Non-standard $Z function used.
+   REFSIZEGTM+4 F - Undefined Function.
+         I $D(V)#2 S SIZE=$ZL(V)
+   VARSIZEGTM+1 S - Non-standard $Z function used.
+   VARSIZEGTM+1 F - Undefined Function.
+         I $D(V)>1 S I="" F  S I=$O(V(I)) Q:'I  S SIZE=SIZE+$ZL(V(I))
+   VARSIZEGTM+2 S - Non-standard $Z function used.
+   VARSIZEGTM+2 F - Undefined Function.
+         S ZV=$ZVERSION
+   GMT+2        S - Non-standard $Z special variable used.
+         . O D:(shell="/bin/sh":comm="date -u +'%a, %d %b %Y %H:%M:%S %Z'|sed 's/UTC/GMT/g'")::"pipe"
+   GMT+7        S - 'OPEN' command should be invoked through ^%ZIS.
+         . U OLDIO C D
+   GMT+9        S - 'Close' command should be invoked through 'D ^%ZISC'.
+         if $data(^%web(17.6001,"B",method,urlPattern)) do
+   addService+24W - Invalid global variable name.
+         . new routine set routine=$order(^%web(17.6001,"B",method,urlPattern,""))
+   addService+25W - Invalid global variable name.
+         . set ien=$order(^%web(17.6001,"B",method,urlPattern,routine,0))
+   addService+26W - Invalid global variable name.
+         . kill ^%web(17.6001,"B",method,urlPattern)
+   addService+27W - Invalid global variable name.
+         . set $piece(^%web(17.6001,0),"^",3)=ien
+   addService+28W - Invalid global variable name.
+   addService+28S - Set to a '%' global.
+         . set ien=$o(^%web(17.6001," "),-1)+1
+   addService+30W - Invalid global variable name.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 31
+
+SYNWEBUT        * *  399 Lines,  15231 Bytes, Checksum: B166842273
+         . set $piece(^%web(17.6001,0),"^",3,4)=ien_"^"_ien
+   addService+31W - Invalid global variable name.
+   addService+31S - Set to a '%' global.
+         kill ^%web(17.6001,ien)
+   addService+35W - Invalid global variable name.
+         set ^%web(17.6001,ien,0)=method
+   addService+38W - Invalid global variable name.
+   addService+38S - Set to a '%' global.
+         set ^%web(17.6001,ien,1)=urlPattern
+   addService+39W - Invalid global variable name.
+   addService+39S - Set to a '%' global.
+         set ^%web(17.6001,ien,2)=routine
+   addService+40W - Invalid global variable name.
+   addService+40S - Set to a '%' global.
+         set ^%web(17.6001,"B",method,urlPattern,routine,ien)=""
+   addService+41W - Invalid global variable name.
+   addService+41S - Set to a '%' global.
+         . if $g(auth)           set $piece(^%web(17.6001,ien,"AUTH"),"^",1)=1
+   addService+45W - Invalid global variable name.
+   addService+45S - Set to a '%' global.
+         . if $g(authKey)'=""    set $piece(^%web(17.6001,ien,"AUTH"),"^",2)=$$FIND1^DIC(19.1,,"QX",authKey,"B")
+   addService+46W - Invalid global variable name.
+   addService+46S - Set to a '%' global.
+         . if $g(authOption)'="" set $piece(^%web(17.6001,ien,"AUTH"),"^",3)=$$FIND1^DIC(19,,"QX",authOption,"B")
+   addService+47W - Invalid global variable name.
+   addService+47S - Set to a '%' global.
+         . new n for n=0:0 set n=$order(params(n)) quit:'n  set ^%web(17.6001,ien,"PARAMS",n,0)=params(n)
+   addService+51W - Invalid global variable name.
+   addService+51S - Set to a '%' global.
+         . set ^%web(17.6001,ien,"PARAMS",0)="^17.60012S^"_lastn_"^"_lastn
+   addService+53W - Invalid global variable name.
+   addService+53S - Set to a '%' global.
+         if $data(^%web(17.6001,"B",method,urlPattern)) do
+   deleteService+8
+                W - Invalid global variable name.
+         . new routine set routine=$order(^%web(17.6001,"B",method,urlPattern,""))
+   deleteService+9
+                W - Invalid global variable name.
+         . set ien=$order(^%web(17.6001,"B",method,urlPattern,routine,0))
+   deleteService+10
+                W - Invalid global variable name.
+         . kill ^%web(17.6001,"B",method,urlPattern)
+   deleteService+11
+                W - Invalid global variable name.
+         . kill ^%web(17.6001,ien)
+   deleteService+12
+                W - Invalid global variable name.
+         . set $piece(^%web(17.6001,0),"^",3)=ien
+   deleteService+13
+                W - Invalid global variable name.
+   deleteService+13
+                S - Set to a '%' global.
+         . set $piece(^%web(17.6001,0),"^",4)=$piece(^%web(17.6001,0),"^",4)-1
+   deleteService+14
+                W - Invalid global variable name.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 32
+
+SYNWEBUT        * *  399 Lines,  15231 Bytes, Checksum: B166842273
+         . set $piece(^%web(17.6001,0),"^",4)=$piece(^%web(17.6001,0),"^",4)-1
+   deleteService+14
+                S - Set to a '%' global.
+   deleteService+14
+                W - Invalid global variable name.
+   addService   S - Violates VA programming standards.
+   deleteServiceS - Violates VA programming standards.
+   setError     S - Violates VA programming standards.
+   setError1    S - Violates VA programming standards.
+   UNKARGS+5    F - Reference to routine '^VPRJRUT'. That isn't in this UCI.
+
+SYNYOTTA        * *  545 Lines,  17202 Bytes, Checksum: B159267791
+SYNYOTTA ;gpl - agile web server ; 2/27/17 4:33pm
+   SYNYOTTA     S - First line of routine violates the SAC.
+         i kbaihd="" d  b  ;
+   homedir+2    S - Break command used.
+         i $e(kbaihd,$l(kbaihd))="/" s kbaihd=$e(kbaihd,1,$l(kbaihd)-1) 
+   homedir+4    W - Blank(s) at end of line.
+         zsy "ls -DRL --file-type ~/www > ~/www/dirconfig.txt"
+   build+13     F - Non-standard (Undefined) 'Z' command.
+         . . s @groot@("ops",distdir,"distdir",zien,zien2)="" 
+   bldgraph+102 W - Blank(s) at end of line.
+         s zcmd=$na(^tmp("kbaicmd",$j))
+   scan+6       W - Invalid global variable name.
+         zsy "bash ../www/scan.sh"
+   scan+17      F - Non-standard (Undefined) 'Z' command.
+         n where s where=$na(^tmp("kbaiscan",$j))
+   scan+18      W - Invalid global variable name.
+         . d FILESYS^%W0(.rtn,.filter) 
+   wssee+32     W - Blank(s) at end of line.
+         n gn s gn=$na(^tmp("kbaiout",$j))
+   style+1      W - Invalid global variable name.
+         . d FILESYS^%W0(.rtn,.filter) 
+   style+9      W - Blank(s) at end of line.
+         . s rtn=$na(^tmp("kbaiwsai",$j))
+   multout+3    W - Invalid global variable name.
+dir(rtn,zpar) --
+          
+   dir          W - Null line (no commands or comment).
+         i $g(zien2)="" zwr @$$setroot@("graph",zien,*) q  ;
+   show+2       F - Non-standard (Undefined) 'Z' command.
+         zwr @$$setroot@("graph",zien,zien2,*)
+   show+3       F - Non-standard (Undefined) 'Z' command.
+hashpars(input,pairs) --
+          
+   hashpars     W - Null line (no commands or comment).
+         zsy @zcmd
+   stat+3       F - Non-standard (Undefined) 'Z' command.
+         s zwhere=$na(^tmp("kbaiweb","stat",1))
+   stat+4       W - Invalid global variable name.
+         s ln=$g(^vprhttp("log",dt,$j,id,"rewrite","from"),0)+1
+   logrewr+3    W - Invalid global variable name.
+         s ^vprhttp("log",dt,$j,id,"rewrite","from",0)=ln
+   logrewr+4    W - Invalid global variable name.
+
+Compiled list of Errors and Warnings                                                                  Dec 04, 2026@05:07:09 page 33
+
+SYNYOTTA        * *  545 Lines,  17202 Bytes, Checksum: B159267791
+         s ^vprhttp("log",dt,$j,id,"rewrite",ln,"from")=$g(from)
+   logrewr+5    W - Invalid global variable name.
+         s ^vprhttp("log",dt,$j,id,"rewrite",ln,"to")=$g(to)
+   logrewr+6    W - Invalid global variable name.
+         d addto^%yottautl(rtn,"<h1>items not found</h1>") 
+   rewrite+5    W - Blank(s) at end of line.
+         s zr=$na(^vprhttp("log"))
+   rewrite+6    W - Invalid global variable name.
+   addgraph     S - Violates VA programming standards.
+   addtag       S - Violates VA programming standards.
+   altfile      S - Violates VA programming standards.
+   bldgraph     S - Violates VA programming standards.
+   build        S - Violates VA programming standards.
+   count        S - Violates VA programming standards.
+   counts       S - Violates VA programming standards.
+   deuri        S - Violates VA programming standards.
+   dir          S - Violates VA programming standards.
+   dirpart      S - Violates VA programming standards.
+   fmtptr       S - Violates VA programming standards.
+   gshow        S - Violates VA programming standards.
+   hashpars     S - Violates VA programming standards.
+   homedir      S - Violates VA programming standards.
+   isfile       S - Violates VA programming standards.
+   locate       S - Violates VA programming standards.
+   logrewr      S - Violates VA programming standards.
+   match        S - Violates VA programming standards.
+   multout      S - Violates VA programming standards.
+   parent       S - Violates VA programming standards.
+   recount      S - Violates VA programming standards.
+   repar        S - Violates VA programming standards.
+   reuri        S - Violates VA programming standards.
+   rewrite      S - Violates VA programming standards.
+   scan         S - Violates VA programming standards.
+   setroot      S - Violates VA programming standards.
+   show         S - Violates VA programming standards.
+   stat         S - Violates VA programming standards.
+   style        S - Violates VA programming standards.
+   testscan     S - Violates VA programming standards.
+   useuri       S - Violates VA programming standards.
+   wssee        S - Violates VA programming standards.
+   wssee+22     F - Reference to routine '^%W0'. That isn't in this UCI.
+   wssee+2      F - Reference to routine '^%yottahtm'. That isn't in this UCI.
+   multout+8    F - Reference to routine '^%yottautl'. That isn't in this UCI.
+   rewrite+3    F - Reference to routine '^%yottaweb'. That isn't in this UCI.
+   multout+6    F - Reference to routine '^%yottaweb'. That isn't in this UCI.
+   wssee+4      F - Reference to routine '^VPRJRUT'. That isn't in this UCI.
+   wssee+20     F - Reference to routine '^VPRJRUT'. That isn't in this UCI.
+
+--- END ---[?4i[5i[4w[4i[?3l
+
+VEHU>
+
+VEHU>
