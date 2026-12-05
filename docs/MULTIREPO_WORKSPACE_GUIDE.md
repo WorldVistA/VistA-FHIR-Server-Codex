@@ -6,7 +6,7 @@ This guide defines how to work across the repositories involved in the
 VistA-on-FHIR program. Each repository is independent and deployable on its
 own; this document describes how they relate and how to work across the seams.
 
-Last updated: 2026-10-07 (previous: 2026-06-14)
+Last updated: 2026-12-05 (previous: 2026-10-07)
 
 ## Repository Roles
 
@@ -21,6 +21,7 @@ rules are in its `AGENTS.md`, bridged to Claude Code by a one-line
 | Short name | Local directory | Role |
 |---|---|---|
 | `FHIR` | `VistA-FHIR-Server-Codex` | VistA→FHIR read server (`C0FHIR*`), unified FHIR writeback framework (`C0FW*`), quality evaluation (`C0FQUAL`), and the fleet ops scripts. The anchor repo. |
+| `C0A` | `Vista-SMART-on-FHIR` | SMART App Launch authorization server (`C0A*`), private. Second base on Show only, `https://showfhir.vistaplex.org/smart/fhir`. Open `/fhir` stays open. Codex reaches it through one guarded call in `SYNWEBRG`: `IF $L($T(REG^C0AWEB)) DO REG^C0AWEB`. STU2.2 passed all four groups on 2026-12-02. Plan and criteria: `PLAN.md`, `docs/CRITERIA.md`. Sequence: `Vista-on-FHIR/docs/PATH_FORWARD.md`. |
 | `SOURCE` | `FHIR-source-files` | Source bundles, fixtures, and parity artifacts for FHIR read output. |
 
 ### Quality and population
@@ -92,6 +93,7 @@ your session so the agent loads the right context.
 | Quality measure wrong (IPP/NUMER, label, preset) | `FHIR`, `HL7Q`, `C0X` | Fix `C0FQUAL`/dashboard in `FHIR`; add a machine check to `scripts/smoke-quality-host.sh`; re-run `HL7Q` daily rotation; `deploy-quality-all.sh` |
 | Population query / SPARQL | `C0X`, `FHIR` | Extend documented `C0X` entry points; POPIDX reindex (`QUALITY_REINDEX=1`) if code triples changed |
 | FHIR JSON encoder (speed, fail-loud, plugin) | `REHMP`, `FHIR` | Change `C0RGFENC`/plugin in `REHMP`; **ship `C0RGFENC.m` + `C0RGZYEN.m` with every Codex sync on every host** (rpmsfhir 500'd without them, 2026-10-04) |
+| SMART App Launch (authorize, token, patient scope) | `C0A`, `FHIR` | Edit `C0A*` in `Vista-SMART-on-FHIR`. Leave Codex at the guarded `SYNWEBRG` call unless that hook itself is wrong. Copy to Show only (`root@showfhir.vistaplex.org`, container `Show`, user `vehu`). Do not add Show or `/smart` to `deploy-quality-all.sh`. A bearer stays off open `/fhir`. Bulk Data `$export` is still unbuilt and is not part of this seam. |
 | RPMS-only or VistA-only FileMan field | `FHIR`, `RPMS` | DD-guard in `FHIR` (`$$VFIELD^DILFD`); prove on `rpms-candidate` via `rpms-fhir/docs/TEST_GATE.md` before `rpmsfhir` |
 | Host CPRS UI stale (`ui-versions DRIFT`) | `REHMP` | `rehmp/deploy/publish-ui-all.sh` — Caddy serves the dist from the host, not the container |
 
@@ -149,6 +151,7 @@ message, test log, or doc):
 
 ```
 FHIR_SHA:    <git sha>
+C0A_SHA:     <git sha, if SMART auth was involved>
 C0FO_SHA:    <git sha, if ordering was involved>
 REHMP_SHA:   <git sha, if gateway was involved>
 CPRS_SHA:    <git sha, if harness was involved>

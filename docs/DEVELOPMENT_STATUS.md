@@ -135,9 +135,11 @@ provides:
 
 Current focus: keeping the US Quality Core result green on every fleet host
 (fhirdev and iris2 still skip or fail where Show does not), the January 2027
-Connectathon CMS QPP/HQR lane, and the two certification-shaped gaps named
-in `Vista-on-FHIR/docs/HTI5_IMPACT_AND_STRATEGY_2026-10-27.md` — SMART App
-Launch and Bulk Data `$export`.
+Connectathon US Quality Core lane, and Bulk Data `$export`, the remaining
+certification-shaped gap. SMART App Launch STU2.2 passed on Show on
+2026-12-02 (`Vista-SMART-on-FHIR`, base
+`https://showfhir.vistaplex.org/smart/fhir`). Sequence:
+`Vista-on-FHIR/docs/PATH_FORWARD.md`.
 
 ## Gap analysis
 
@@ -161,8 +163,10 @@ Launch and Bulk Data `$export`.
    handful of failures; a host only passes once its cohort carries the
    example resources. US Core 7.0 on `/altfhir` (2026-10-11: 215 pass / 51
    fail / 310 skip) remains open work owned with
-   `HL7-FHIR-quality-testing`. No SMART App Launch and no Bulk Data
-   `$export` yet — the two pieces an ONC (g)(10) test run would require.
+   `HL7-FHIR-quality-testing`. SMART App Launch STU2.2 passed on Show
+   on 2026-12-02, on a second base that leaves `/fhir` open. Bulk Data
+   `$export` is still absent — the remaining piece an ONC (g)(10) test
+   run would require.
 3. **AI Consult is not an order.** It files a TIU note/DiagnosticReport and
    now participates in Quality AI Consult update/re-eval loops, but is not
    connected to VistA consult ordering or the VistA-ordering-service.
