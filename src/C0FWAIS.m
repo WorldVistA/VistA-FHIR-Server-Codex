@@ -3,18 +3,18 @@ C0FWAIS ; VEHU/Codex - AI Consult web service orchestration ;Jun 05, 2026
  ;
  Q
  ;
-WS(OUT,FILTER) ; GET /aiconsult?dfn=&file=0|1&mode=&measure=
- N AI,DFN,ERR,FILE,MEASURE,MODE,PAT,PATJSON,REQ,RESP,REPORTS,STAGE,TMP,UPD
+WS(OUT,FILTER) ; GET /aiconsult?dfn=&file=0|1&mode=&measure=&model=
+ N AI,DFN,ERR,FILE,MEASURE,MODE,MODEL,PAT,PATJSON,REQ,RESP,REPORTS,STAGE,TMP,UPD
  S U="^",HTTPRSP("mime")="application/fhir+json"
  K OUT
  S DFN=+$G(FILTER("dfn"))
  I DFN<1 D OO(.OUT,"error","exception","Missing or invalid dfn parameter") Q
  S FILE=$S($G(FILTER("file"))="0":0,1:1)
  S STAGE=$S($G(FILTER("stage"))="2":2,1:1)
- S MODE=$G(FILTER("mode")),MEASURE=$G(FILTER("measure"))
- D PATBNDL(DFN,.PAT,.PATJSON,.ERR,STAGE)
+ S MODE=$G(FILTER("mode")),MEASURE=$G(FILTER("measure")),MODEL=$G(FILTER("model"))
+ D PATBNDL(DFN,.PAT,.PATJSON,.ERR,STAGE,MODE)
  I $G(ERR)'="" D OO(.OUT,"error","exception",ERR) Q
- D CALLCDS(.PATJSON,.AI,.ERR,MODE,MEASURE)
+ D CALLCDS(.PATJSON,.AI,.ERR,MODE,MEASURE,MODEL)
  I $G(ERR)'="" D OO(.OUT,"error","exception",ERR) Q
  D DECORATE(.PAT,.AI,.REPORTS)
  I STAGE=2,'$D(REPORTS("entry")) D FBACK(.PAT,.REPORTS)
@@ -111,11 +111,12 @@ DECACT(BODY,REQ,ERR) ; Decode accepted quality action request body
  I $D(ERR) S ERR="Unable to decode acceptedActions JSON"
  Q
  ;
-PATBNDL(DFN,OUT,JSON,ERR,STAGE) ; Build patient Bundle as native array and canonical JSON
+PATBNDL(DFN,OUT,JSON,ERR,STAGE,MODE) ; Build patient Bundle as native array and canonical JSON
  N FILTER
  K OUT,JSON,ERR
  S FILTER("dfn")=+DFN
- I +$G(STAGE)=2 S FILTER("domain")="Condition"
+ I $$UPCASE^C0FHIR($G(MODE))="CONDITION" S FILTER("domain")="Condition,DocumentReference"
+ E  I +$G(STAGE)=2 S FILTER("domain")="Condition"
  D GETFHIR^C0FHIR(.JSON,.FILTER)
  D DECODE^XLFJSON("JSON","OUT","ERR")
  I $D(ERR) S ERR="Unable to decode generated patient FHIR Bundle JSON" Q
@@ -150,7 +151,7 @@ ISEVID(ROOT,IEN,RIEN) ; $$ - true if graph entry is Stage 1/2 seed evidence
  . I $G(@ROOT@(IEN,"json","entry",RIEN,"resource","meta","tag",CI,"system"))="https://github.com/glilly/cds-hooks-on-fhir/seed/stage2/evidence" S SYS=1
  Q +$G(SYS)
  ;
-CALLCDS(JSON,AI,ERR,MODE,MEASURE) ; POST patient bundle JSON to cds1
+CALLCDS(JSON,AI,ERR,MODE,MEASURE,MODEL) ; POST patient bundle JSON to cds1
  N HDR,OPT,PAYLOAD,RET,STATUS,URL
  K AI,ERR,PAYLOAD,RET,HDR
  D CHUNK(.JSON,.PAYLOAD)
@@ -158,12 +159,21 @@ CALLCDS(JSON,AI,ERR,MODE,MEASURE) ; POST patient bundle JSON to cds1
  S URL="https://cds1.vistaplex.org/analyze"
  I $G(MODE)'="" S URL=URL_"?mode="_$G(MODE)
  I $G(MEASURE)'="" S URL=URL_$S(URL["?":"&",1:"?")_"measure="_$G(MEASURE)
+ I $$MODELOK($G(MODEL)) S URL=URL_$S(URL["?":"&",1:"?")_"model="_MODEL
  S STATUS=$$%^%WC(.RET,"POST",URL,.PAYLOAD,"application/fhir+json",60,.HDR,.OPT)
  I +$G(STATUS)'=0 S ERR="cds1 curl exit status "_STATUS Q
  I $G(HDR("STATUS"))'="",($G(HDR("STATUS"))<200!($G(HDR("STATUS"))>299)) S ERR="cds1 HTTP status "_$G(HDR("STATUS")) Q
  D DECODE^XLFJSON("RET","AI","ERR")
  I $D(ERR) S ERR="Unable to decode cds1 response JSON"
  Q
+ ;
+MODELOK(X) ; $$ - model id is a short token
+ N CH,I,OK
+ S X=$G(X),OK=1
+ I X="" S OK=0
+ I $L(X)>64 S OK=0
+ I OK F I=1:1:$L(X) S CH=$E(X,I) I CH'?1AN&(CH'="-")&(CH'=".")&(CH'="_") S OK=0 Q
+ Q OK
  ;
 CALLUPD(JSON,OUT,ERR) ; POST quality accepted actions to cds1 update-bundle endpoint
  N HDR,OPT,PAYLOAD,RET,STATUS,URL

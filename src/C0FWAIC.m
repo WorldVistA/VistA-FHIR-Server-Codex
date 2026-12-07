@@ -17,7 +17,7 @@ LOAD(ROOT,IEN,RIEN,RETURN) ; File one AI Consult DiagnosticReport as a TIU docum
  S @ROOT@(IEN,"load","AIConsult",RIEN,"resourceType")="DiagnosticReport"
  S @ROOT@(IEN,"load","AIConsult",RIEN,"title")=TITLE
  S @ROOT@(IEN,"load","AIConsult",RIEN,"tiuTitle")=TIUTITLE
- I $$HASPTFILE(DFN,TXT) D  Q
+ I $$HASBODY(DFN,$$CONC(ROOT,IEN,RIEN),TXT) D  Q
  . S @ROOT@(IEN,"load","AIConsult",RIEN,"result")="already matched patient TIU"
  . D SET^C0FWSTAT(ROOT,IEN,RIEN,"AIConsult","DiagnosticReport","skipped","AI Consult TIU document already matched patient TIU",.RETURN)
  S RES=$$MAKENOV^C0FWTIU(DFN,TXT,TIUTITLE)
@@ -72,13 +72,42 @@ VISIT(ROOT,IEN,RIEN) ; $$ - encounter visit pointer
  S VISIT=$$VISITREF^C0FWENC(ROOT,IEN,REF)
  Q +VISIT
  ;
-HASPTFILE(DFN,TXT) ; $$ - AI Consult text already exists for patient
- N SNIP,TIU
- S SNIP=$$SNIP^C0FWTIU($G(TXT))
+CONC(ROOT,IEN,RIEN) ; $$ - report conclusion
+ Q $G(@ROOT@(IEN,"json","entry",RIEN,"resource","conclusion"))
+ ;
+HASBODY(DFN,CONC,TXT) ; $$ - this note body is already filed for the patient
+ ; The title line is shared by every CMS1xx report, so a 40-character
+ ; title match blocked a new note. Match the end of the conclusion
+ ; against the note text with line wraps joined back together.
+ N FLAT,SNIP,TIU
+ S SNIP=$$TAIL($S($G(CONC)'="":CONC,1:$G(TXT)))
  I SNIP="" Q 0
- S TIU=0
- F  S TIU=$O(^TIU(8925,"C",+$G(DFN),TIU)) Q:+TIU=0  I $$TXTHAS^C0FWTIU(TIU,SNIP) Q
+ S TIU=0,FLAT=""
+ F  S TIU=$O(^TIU(8925,"C",+$G(DFN),TIU)) Q:+TIU=0  S FLAT=$$FLAT(TIU) I FLAT[SNIP Q
  Q $S(+TIU>0:1,1:0)
+ ;
+FLAT(TIU) ; $$ - one note with wrapped lines joined
+ N I,S
+ S S="",I=0
+ F  S I=$O(^TIU(8925,+$G(TIU),"TEXT",I)) Q:+I=0  S S=S_" "_$G(^TIU(8925,+$G(TIU),"TEXT",I,0))
+ Q $$ONEWS(S)
+ ;
+TAIL(TXT) ; $$ - last 40 characters of the note body
+ N S
+ S S=$$ONEWS(TXT)
+ I $L(S)<12 Q ""
+ I $L(S)'>40 Q S
+ Q $E(S,$L(S)-39,$L(S))
+ ;
+ONEWS(TXT) ; $$ - collapse whitespace to single spaces
+ N CH,I,OUT,SP
+ S OUT="",SP=0
+ F I=1:1:$L($G(TXT)) D
+ . S CH=$E(TXT,I)
+ . I " "[CH!(CH=$C(9))!(CH=$C(10))!(CH=$C(13)) S SP=1 Q
+ . I SP,OUT'="" S OUT=OUT_" "
+ . S SP=0,OUT=OUT_CH
+ Q $$TRIM(OUT)
  ;
 TITLE(ROOT,IEN,RIEN) ; $$ - TIU title
  N S,T
