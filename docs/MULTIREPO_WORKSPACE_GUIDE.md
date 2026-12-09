@@ -6,7 +6,7 @@ This guide defines how to work across the repositories involved in the
 VistA-on-FHIR program. Each repository is independent and deployable on its
 own; this document describes how they relate and how to work across the seams.
 
-Last updated: 2026-12-05 (previous: 2026-10-07)
+Last updated: 2026-12-09 (previous: 2026-12-05)
 
 ## Repository Roles
 
@@ -41,6 +41,8 @@ rules are in its `AGENTS.md`, bridged to Claude Code by a one-line
 | `CPRS` | `CPRS-on-FHIR` | CPRS-succession specs: CFH-* write contracts and harnesses (`harness/CFH-WRITE-001/harness.py`). |
 | `BSTS` | `bsts-vista` | BSTS terminology source for VistA. |
 | `CDS` | `cds-hooks-on-fhir` | CDS Hooks / AI Consult / CQL quality-eval sidecar (cds1). Non-MUMPS. |
+| `AIC` | `Vista-AI-Consult` | Plan and notes for an English-language AI Consult narrative. No server code. The CDS server stays in `cds-hooks-on-fhir`, filing stays in Codex, and the note UI stays in `rehmp`. |
+| `FED` | `Vista-Federation` | Federated CPRS demo: eighteen synthetic records split across DevFHIR, WorldVistA, RPMS, and IRIS and reassembled in `demo/`. The single-site CPRS demo stays in `rehmp`. Public page: `https://devfhir.vistaplex.org/demos/federation/demo/`. |
 
 ### Domain services
 
@@ -66,7 +68,9 @@ rules are in its `AGENTS.md`, bridged to Claude Code by a one-line
 | `DOCS` | `Vista-on-FHIR` | Cross-repo documentation, PDF reports, sprint records, Claude Code onboarding, **nightly correctness lane** (`scripts/nightly-correctness-lane.sh`). |
 | `COLLAB` | `collaboration` | WorldVistA shared docs incl. the Cursor + Claude Code tooling report and adoption log. |
 | `CLAIMS` | `AI-FHIR-CLAIMS` | Strategy and talks for the FHIR AI coding workbench. |
+| `JSONM` | `JSON-with-Mumps` | JSON↔MUMPS encode notes and benches (`ZYENCODE`, the rehmp C plugin, XLFJSON). Not the production path; production sources stay in `rehmp` and Codex. |
 | `CPRS-SRC` | `CPRS-source` | Scrubbed CPRS Pascal source (read-only reference; not a git repo). |
+| `SVS` | `svsimport` | NLM SVS value-set XML import into VistA. M routines (`KBAIVS*`) and a KIDS build (`FILEIN^KBAIVS2` into FileMan 176.801–176.803). The terminology gateway stays in `C0T`. |
 
 ### Platform lanes (one repo per host family)
 
@@ -96,6 +100,7 @@ your session so the agent loads the right context.
 | SMART App Launch (authorize, token, patient scope) | `C0A`, `FHIR` | Edit `C0A*` in `Vista-SMART-on-FHIR`. Leave Codex at the guarded `SYNWEBRG` call unless that hook itself is wrong. Copy to Show only (`root@showfhir.vistaplex.org`, container `Show`, user `vehu`). Do not add Show or `/smart` to `deploy-quality-all.sh`. A bearer stays off open `/fhir`. Bulk Data `$export` is still unbuilt and is not part of this seam. |
 | RPMS-only or VistA-only FileMan field | `FHIR`, `RPMS` | DD-guard in `FHIR` (`$$VFIELD^DILFD`); prove on `rpms-candidate` via `rpms-fhir/docs/TEST_GATE.md` before `rpmsfhir` |
 | Host CPRS UI stale (`ui-versions DRIFT`) | `REHMP` | `rehmp/deploy/publish-ui-all.sh` — Caddy serves the dist from the host, not the container |
+| Federated CPRS chart | `FED`, `FHIR` | Static page in `Vista-Federation/demo`. Each row is that site's Codex `GET /fhir?dfn=`. Do not load more slices unless asked. |
 
 ## Practical guidance for 2–3 repo sessions
 
