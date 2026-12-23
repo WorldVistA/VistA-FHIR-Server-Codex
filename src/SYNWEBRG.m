@@ -117,6 +117,7 @@ EN ; Register (or refresh) routes - idempotent for same method+pattern
  . DO addService^%webutils("POST","aiconsult/apply-review","WSAPP^C0FWAIR","","","",.PARAMS)
  IF $T(wsTIUStats^C0FTIUST)'="" DO addService^%webutils("GET","tiustats","wsTIUStats^C0FTIUST")
  IF $T(wsTIUVPatients^C0FTIUST)'="" DO addService^%webutils("GET","tiuvpatients","wsTIUVPatients^C0FTIUST")
+ IF $T(WS^C0FFEDW)'="" DO addService^%webutils("GET","fedcache","WS^C0FFEDW")
  IF $T(wsLists^C0FPSL)'="" DO
  . DO addService^%webutils("GET","problemselection/lists","wsLists^C0FPSL")
  . DO addService^%webutils("GET","problemselection/categories","wsCategories^C0FPSL")

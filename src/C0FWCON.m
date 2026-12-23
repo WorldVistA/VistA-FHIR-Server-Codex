@@ -151,25 +151,41 @@ SCTDES(ROOT,IEN,RIEN) ; $$ - SNOMED designation code extension on SNOMED coding
 SCTDESURL() ; $$ - coding extension URL for SNOMED designation code
  Q "http://vistaplex.org/fhir/StructureDefinition/vista-snomed-designation-code"
  ;
-SCTICD(SCT,FMDT) ; $$ - SNOMED CT code to diagnosis ien, preferring RPMS BSTS then Lexicon
+SCTICD(SCT,FMDT) ; $$ - SNOMED CT code to diagnosis ien, preferring BSTS then Lexicon
  N ICD
- I $$RPMS^C0FWENC() S ICD=$$BSTSICD(SCT,FMDT) I ICD>0 Q ICD
+ S ICD=$$BSTSICD(SCT,FMDT) I ICD>0 Q ICD
  Q $$SCTICD10(SCT)
  ;
-BSTSICD(SCT,FMDT) ; $$ - SNOMED CT code to ICD diagnosis ien via local RPMS BSTS maps
- N CIEN,CODE,ICD,NODE
+BSTSICD(SCT,FMDT) ; $$ - SNOMED CT code to ICD diagnosis ien via local BSTS maps
+ ; Prefer an active ICD-10 map, then an active ICD-9 map.
+ ; WorldVistA KIDS stores both maps in node 3; ICD-10 rows are typed 10D.
+ N CIEN,CODE,ICD,NODE,TYP
  I $G(SCT)="" Q 0
  I '$D(^BSTS(9002318.4,0)) Q 0
- S CIEN=0
- F  S CIEN=$O(^BSTS(9002318.4,CIEN)) Q:CIEN<1  D  Q:+$G(ICD)>0
- . Q:$P($G(^BSTS(9002318.4,CIEN,0)),U,2)'=$G(SCT)
- . S NODE=0 F  S NODE=$O(^BSTS(9002318.4,CIEN,2,NODE)) Q:NODE<1  D  Q:+$G(ICD)>0
- . . S CODE=$P($G(^BSTS(9002318.4,CIEN,2,NODE,0)),U,8)
- . . S ICD=$$ICDIEN(CODE,"ICD-10-CM",FMDT)
- . S NODE=0 F  S NODE=$O(^BSTS(9002318.4,CIEN,3,NODE)) Q:NODE<1  D  Q:+$G(ICD)>0
- . . S CODE=$P($G(^BSTS(9002318.4,CIEN,3,NODE,0)),U,2)
- . . S ICD=$$ICDIEN(CODE,"ICD-9-CM",FMDT)
+ S CIEN=+$O(^BSTS(9002318.4,"CODE",SCT,""))
+ I CIEN<1 S CIEN=0 F  S CIEN=$O(^BSTS(9002318.4,CIEN)) Q:CIEN<1  Q:$P($G(^BSTS(9002318.4,CIEN,0)),U,2)=$G(SCT)
+ I CIEN<1 Q 0
+ S NODE=0 F  S NODE=$O(^BSTS(9002318.4,CIEN,2,NODE)) Q:NODE<1  D  Q:+$G(ICD)>0
+ . S CODE=$P($G(^BSTS(9002318.4,CIEN,2,NODE,0)),U,8)
+ . S ICD=$$ICDACT(CODE)
+ I +$G(ICD)<1 S NODE=0 F  S NODE=$O(^BSTS(9002318.4,CIEN,3,NODE)) Q:NODE<1  D  Q:+$G(ICD)>0
+ . S TYP=$P($G(^BSTS(9002318.4,CIEN,3,NODE,0)),U,3)
+ . Q:TYP'="10D"
+ . S CODE=$P($G(^BSTS(9002318.4,CIEN,3,NODE,0)),U,2)
+ . S ICD=$$ICDACT(CODE)
+ I +$G(ICD)<1 S NODE=0 F  S NODE=$O(^BSTS(9002318.4,CIEN,3,NODE)) Q:NODE<1  D  Q:+$G(ICD)>0
+ . S TYP=$P($G(^BSTS(9002318.4,CIEN,3,NODE,0)),U,3)
+ . Q:TYP="10D"
+ . S CODE=$P($G(^BSTS(9002318.4,CIEN,3,NODE,0)),U,2)
+ . S ICD=$$ICDACT9(CODE)
  Q +$G(ICD)
+ ;
+ICDACT9(ICDTX) ; $$ - ICD-9 diagnosis ien only when the code is active
+ N RET
+ S RET=0,ICDTX=$G(ICDTX) I ICDTX="" Q 0
+ S RET=$$ICDDX^ICDEX(ICDTX,1)
+ I +RET>0,$P(RET,U,10)'=1 S RET=0
+ Q RET
  ;
 SCTICD10(SCT) ; $$ - SNOMED CT code to ICD-10 diagnosis ien (SCTMAP, then Lexicon)
  ; Prefer explicit SCTMAP first so stale Lexicon R69. associations cannot win.
@@ -581,6 +597,8 @@ LOADED(ROOT,IEN,RIEN,VISIT,ICD,ADDPL,MSG,RETURN) ; Record loaded status
  S @ROOT@(IEN,"load","Condition",RIEN,"addToProblemList")=+$G(ADDPL)
  S RETURN("domains","Condition","visitIen")=+VISIT
  S RETURN("domains","Condition","addToProblemList")=+$G(ADDPL)
+ ; Direct LOAD^C0FWCON bypasses C0FWDOM, which otherwise clears the bundle cache.
+ I $T(INV^C0FWCAC)'="" D INV^C0FWCAC(IEN,ROOT)
  Q
  ;
 ERR(ROOT,IEN,RIEN,MSG,RETURN) ; Record error status

@@ -74,6 +74,12 @@ ${domain} {
 		file_server
 	}
 
+	handle_path /demos/federation/* {
+		root * /var/www/rehmp/dist/demos/federation
+		try_files {path} /demo/index.html
+		file_server
+	}
+
 	reverse_proxy 127.0.0.1:9080 {
 		transport http {
 			dial_timeout 30s
