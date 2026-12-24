@@ -178,8 +178,9 @@ HASTXB(RTN,IDX) ; $$ - 1 when Patient already has tribalAffiliation
  ;
 TRIBSET(RTN,IDX,CODE,DISP) ; One US Core tribalAffiliation extension
  NEW N
- ; 101 is not in TribalEntityUS 2.0.0 (US Core 6.1). The graph display is a different tribe.
- IF $GET(CODE)="101" QUIT
+ ; 101 is the Ho-Chunk Nation. The ZZ chart files it with the Eastern Band of Cherokee
+ ; name, whose code is 78. Any other 101 is still dropped.
+ IF $GET(CODE)="101" QUIT:$GET(DISP)'="Eastern Band of Cherokee Indians"  SET CODE="78"
  SET N=$$EXTN(.RTN,IDX)+1
  SET RTN("entry",IDX,"resource","extension",N,"url")="http://hl7.org/fhir/us/core/StructureDefinition/us-core-tribal-affiliation"
  SET RTN("entry",IDX,"resource","extension",N,"extension",1,"url")="tribalAffiliation"
@@ -451,10 +452,11 @@ ENCCOD(CODE,NAME,TYPE) ; Add encounter coding from OS5/CPT and recovered SNOMED
  . SET TYPE("coding",2,"system")="http://www.ama-assn.org/go/cpt"
  . SET TYPE("coding",2,"code")=CODE
  . SET TYPE("coding",2,"code","\s")=""
- . ; V CPT text for these office visits is the SNOMED encounter name. CPT display must match.
+ . ; No CPT display. Its wording changes with each CPT release, and the validator
+ . ; rejects the old wording (99202 under CPT 2027-1). TYPE("text") carries the name.
+ . ; V CPT text for these office visits is the SNOMED encounter name.
  . IF CODE="99202" SET NAME="New patient office or other outpatient visit, 15-29 minutes"
  . IF CODE="99205" SET NAME="New patient office or other outpatient visit, 60-74 minutes"
- . IF NAME'="" SET TYPE("coding",2,"display")=NAME
  IF NAME="" SET NAME=SDISP
  IF NAME'="" SET TYPE("text")=NAME
  QUIT
