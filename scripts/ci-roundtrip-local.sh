@@ -8,6 +8,7 @@
 #   C. sync the working-tree routines into it (local-fhir-container-sync.sh)
 #   D. generate one Synthea patient -> POST /addpatient?load=1 -> capture DFN
 #   E. readback parity: source bundle resourceType counts vs GET /fhir?dfn=
+#   E2. birth date read back equals the source
 #   F. CFH-WRITE-001 clinical write harness against the new patient
 #   G. teardown (kept when --keep or when a stage fails)
 #
@@ -217,6 +218,22 @@ sys.exit(0 if ok else 1)
 PYEOF
 )"
 if [[ $? -eq 0 ]]; then row "E readback parity" PASS "$PARITY"; else row "E readback parity" FAIL "$PARITY"; fi
+
+# E2. birth date survives the load. A date with no time used to be filed as
+#     24:00 of the day before.
+BIRTH="$(python3 - "$BUNDLE" "$WORK/readback.json" <<'PYEOF'
+import json, sys
+def born(path):
+    for e in json.load(open(path)).get("entry", []):
+        r = e.get("resource") or {}
+        if r.get("resourceType") == "Patient": return r.get("birthDate") or ""
+    return ""
+src, chart = born(sys.argv[1]), born(sys.argv[2])
+print(f"source={src} chart={chart}")
+sys.exit(0 if src and src[:10] == chart else 1)
+PYEOF
+)"
+if [[ $? -eq 0 ]]; then row "E2 birth date" PASS "$BIRTH"; else row "E2 birth date" FAIL "$BIRTH"; fi
 
 # F. clinical write harness (frozen contract CFH-WRITE-001)
 if python3 "$CPRS_HARNESS" --base "$BASE" --dfn "$DFN" >"$WORK/harness.log" 2>&1; then

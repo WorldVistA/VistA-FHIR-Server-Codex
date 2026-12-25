@@ -103,6 +103,9 @@ FHIRTFM(DTIN) ; $$ - ISO/FHIR instant to FileMan date/time
  N TS
  S TS=$$FHIRISO2HL7($G(DTIN))
  Q:TS="" -1
+ ; FileMan writes midnight as 24:00 of the day before, so a date with no time
+ ; would lose a day. Use noon, as C0FWLAB and C0FWPRC do.
+ I $E(TS,9,14)="000000" S TS=$E(TS,1,8)_"120000"
  Q $$HL7TFM^XLFDT(TS)
  ;
 FHIRTHL7(DTIN) ; $$ - ISO/FHIR instant to compact HL7 timestamp

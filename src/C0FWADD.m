@@ -317,8 +317,9 @@ SEX(X) ; $$ - VistA sex code from FHIR gender
  S X=$G(X)
  Q $S(X="male":"M",X="female":"F",1:"")
  ;
-DOB(X) ; $$ - FileMan DOB from FHIR birthDate
- Q $$FHIRTFM^C0FWFUTL($G(X))
+DOB(X) ; $$ - FileMan DOB from FHIR birthDate, a date with no time
+ S X=$$FHIRTFM^C0FWFUTL($G(X))
+ Q $S(X>0:X\1,1:X)
  ;
 SSN(ROOT,IEN,RIEN) ; $$ - SSN from Patient.identifier
  N IDX,SSN,SYS
