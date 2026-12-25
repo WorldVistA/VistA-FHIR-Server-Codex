@@ -12,14 +12,74 @@ C0FFEDV ; VEHU/Codex - Federated view: one patient, local plus remote ;Dec 25, 2
  ;
 BUILD(C0FVDFN,C0FVOUT) ; Pull every remote site, then rebuild the view
  ; C0FVOUT("status")="local" (no federation entry), "ok", or "error"
- N C0FVID
+ N C0FVID,C0FVTO
+ N DFN,FILTER,FORM,RTN ; Kernel and the chart build may kill these names
  K C0FVOUT
+ S C0FVTO=15 ; seconds per site
  S C0FVDFN=+$G(C0FVDFN),C0FVID=$$IDENT(C0FVDFN)
  I C0FVID="" S C0FVOUT("status")="local" Q
  L +^C0FCACHE("view",C0FVDFN):60 E  S C0FVOUT("status")="error",C0FVOUT("error")="view is being built" Q
  D PULL(C0FVID,.C0FVOUT)
  D MAKE(C0FVDFN,C0FVID,.C0FVOUT)
  L -^C0FCACHE("view",C0FVDFN)
+ Q
+ ;
+WEB(C0FVRTN,C0FVFIL,C0FVDFN,C0FVTYPE,C0FVRID) ; $$ - answer one FHIR read from the view
+ ; 1 answered, 0 use the local path, -1 the view could not be built or is unsafe
+ N C0FVROOT,C0FVRES,C0FVBUN,C0FVERR,C0FVN,C0FVMAP,C0FVCNT,C0FVALL,C0FVF,C0FVOUT,C0FVE,C0FVBAD
+ S C0FVDFN=+$G(C0FVDFN)
+ I $$IDENT(C0FVDFN)="" Q 0
+ S C0FVRES=$$RESTYPE^C0FWCAC($G(C0FVTYPE)) I C0FVRES="" Q 0
+ S C0FVROOT=$$ROOT(C0FVDFN)
+ I C0FVROOT="" D BUILD(C0FVDFN,.C0FVOUT) S C0FVROOT=$$ROOT(C0FVDFN)
+ I C0FVROOT="" Q -1
+ S C0FVMAP("Patient/"_C0FVDFN)="",C0FVBAD=0
+ I $G(C0FVRID)'="",C0FVRID'="_search" D  Q $S(C0FVBAD:-1,1:$D(C0FVE)>0)
+ . S C0FVN=+$O(@C0FVROOT@("SPO",C0FVRES_"/"_C0FVRID,"entry","")) Q:C0FVN<1
+ . M C0FVE("resource")=@C0FVROOT@("bundle","entry",C0FVN,"resource")
+ . I $$OTHER(.C0FVE,.C0FVMAP) S C0FVBAD=1 Q
+ . K C0FVBUN M C0FVBUN=C0FVE("resource")
+ . D SEND(.C0FVBUN,.C0FVRTN)
+ ; FINDS stops at 200 by default and reports only what it returned. Ask for
+ ; everything, so the total is true and a full search is the full record.
+ M C0FVF=C0FVFIL
+ S C0FVCNT=+$G(C0FVFIL("_count")),C0FVF("_count")=999999
+ D FINDS^C0FWCAC(.C0FVF,C0FVROOT,C0FVRES,.C0FVBUN)
+ S C0FVALL=+$G(C0FVBUN("total"))
+ I C0FVCNT>0,C0FVCNT<C0FVALL D
+ . S C0FVF("_count")=C0FVCNT K C0FVBUN
+ . D FINDS^C0FWCAC(.C0FVF,C0FVROOT,C0FVRES,.C0FVBUN)
+ . S C0FVBUN("total")=C0FVALL
+ S C0FVN="" F  S C0FVN=$O(C0FVBUN("entry",C0FVN)) Q:C0FVN=""  D  Q:C0FVBAD
+ . K C0FVE M C0FVE=C0FVBUN("entry",C0FVN)
+ . I $$OTHER(.C0FVE,.C0FVMAP) S C0FVBAD=1
+ I C0FVBAD Q -1
+ D WARN(C0FVROOT,.C0FVBUN,C0FVCNT,C0FVALL)
+ D SEND(.C0FVBUN,.C0FVRTN)
+ Q 1
+ ;
+SEND(C0FVBUN,C0FVRTN) ; Encode one resource as the HTTP body
+ N C0FVERR
+ K C0FVRTN
+ D TOJSON^C0FHIRBU(.C0FVBUN,.C0FVRTN,.C0FVERR)
+ S HTTPRSP("mime")="application/fhir+json"
+ Q
+ ;
+WARN(C0FVROOT,C0FVBUN,C0FVCNT,C0FVALL) ; Say so when the answer is not the whole, current record
+ N C0FVS,C0FVST,C0FVI,C0FVN,C0FVOO
+ S C0FVI=0,C0FVS=""
+ F  S C0FVS=$O(@C0FVROOT@("meta","site",C0FVS)) Q:C0FVS=""  D
+ . S C0FVST=$G(@C0FVROOT@("meta","site",C0FVS)) Q:C0FVST="ok"
+ . S C0FVI=C0FVI+1,C0FVOO("issue",C0FVI,"severity")="warning",C0FVOO("issue",C0FVI,"code")="incomplete"
+ . S C0FVOO("issue",C0FVI,"diagnostics")=$$SITENAME^C0FFEDC(C0FVS)_" could not be reached when this patient was selected. "_$S(C0FVST="stale":"Its last saved copy is included.",1:"Its records are not included.")
+ I C0FVCNT>0,C0FVCNT<C0FVALL D
+ . S C0FVI=C0FVI+1,C0FVOO("issue",C0FVI,"severity")="warning",C0FVOO("issue",C0FVI,"code")="incomplete"
+ . S C0FVOO("issue",C0FVI,"diagnostics")="Showing "_C0FVCNT_" of "_C0FVALL_" matches because of _count. Leave _count out to get them all."
+ Q:C0FVI<1
+ S C0FVOO("resourceType")="OperationOutcome"
+ S C0FVN=$O(C0FVBUN("entry",""),-1)+1
+ M C0FVBUN("entry",C0FVN,"resource")=C0FVOO
+ S C0FVBUN("entry",C0FVN,"search","mode")="outcome"
  Q
  ;
 LOCAL() ; $$ - this site's code in the MPI rows
@@ -58,6 +118,7 @@ MAKE(C0FVDFN,C0FVID,C0FVOUT) ; Build the next generation, index it, then switch 
  D LIVE^C0FWCAC(.C0FVREQ,.C0FVBUN)
  I '$D(C0FVBUN("entry")) S C0FVOUT("status")="error",C0FVOUT("error")="local record is empty" Q
  S C0FVN=+$O(C0FVBUN("entry",""),-1),C0FVOUT("count",$$LOCAL())=C0FVN
+ D SELF(.C0FVBUN,C0FVDFN,C0FVID)
  S C0FVS="" F  S C0FVS=$O(^C0FCACHE("bun",C0FVID,C0FVS)) Q:C0FVS=""  D
  . Q:C0FVS=$$LOCAL()
  . Q:'$$LISTED(C0FVID,C0FVS)
@@ -74,6 +135,13 @@ MAKE(C0FVDFN,C0FVID,C0FVOUT) ; Build the next generation, index it, then switch 
  ; Keep one older generation for a request that is still reading it.
  S C0FVN="" F  S C0FVN=$O(^C0FCACHE("view",C0FVDFN,"cache",C0FVN)) Q:C0FVN=""  I C0FVN<C0FVOLD K ^C0FCACHE("view",C0FVDFN,"cache",C0FVN)
  S C0FVOUT("status")="ok",C0FVOUT("total")=C0FVBUN("total")
+ Q
+ ;
+SELF(C0FVBUN,C0FVDFN,C0FVID) ; Local CarePlans and CareTeams name the patient by urn. Use the DFN.
+ N C0FVI,C0FVK
+ S C0FVI="" F  S C0FVI=$O(C0FVBUN("entry",C0FVI)) Q:C0FVI=""  D
+ . F C0FVK="subject","patient","beneficiary","for" D
+ . . I $G(C0FVBUN("entry",C0FVI,"resource",C0FVK,"reference"))=("urn:uuid:"_C0FVID) S C0FVBUN("entry",C0FVI,"resource",C0FVK,"reference")="Patient/"_C0FVDFN
  Q
  ;
 LISTED(C0FVID,C0FVS) ; $$ - 1 when the MPI still lists this site for the person
