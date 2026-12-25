@@ -205,11 +205,21 @@ STORE(C0FIDENT,C0FSITE,C0FBASE,C0FDFN,C0FURL,C0FBUN) ; Store resources and prove
  . D PROV(C0FSITE,C0FTYPE,C0FID,C0FDFN,C0FURL,C0FWHEN)
  . S ^C0FCACHE("idx",C0FIDENT,C0FSITE,C0FTYPE,C0FID)=""
  . S C0FCNT=C0FCNT+1
+ ; "res" is keyed by site and id, and one site may give two patients the same
+ ; id (ServiceRequest/sr-mammo). Keep this person's own copy, with fullUrl.
+ K ^C0FCACHE("bun",C0FIDENT,C0FSITE)
+ M ^C0FCACHE("bun",C0FIDENT,C0FSITE,"entry")=C0FBUN("entry")
  Q C0FCNT
  ;
 STAMP(C0FBUN,C0FI,C0FSITE,C0FBASE) ; Tag origin site on the cached resource
- N C0FTAG
+ N C0FTAG,C0FHAS
  S C0FBUN("entry",C0FI,"resource","meta","source")=C0FBASE
+ ; A loaded slice may already carry this site's tag. Do not add it twice.
+ S C0FTAG="",C0FHAS=0
+ F  S C0FTAG=$O(C0FBUN("entry",C0FI,"resource","meta","tag",C0FTAG)) Q:C0FTAG=""  D
+ . Q:$G(C0FBUN("entry",C0FI,"resource","meta","tag",C0FTAG,"system"))'="https://vistaplex.org/sid/federation-site"
+ . I $G(C0FBUN("entry",C0FI,"resource","meta","tag",C0FTAG,"code"))=C0FSITE S C0FHAS=1
+ Q:C0FHAS
  S C0FTAG=$O(C0FBUN("entry",C0FI,"resource","meta","tag"," "),-1)+1
  S C0FBUN("entry",C0FI,"resource","meta","tag",C0FTAG,"system")="https://vistaplex.org/sid/federation-site"
  S C0FBUN("entry",C0FI,"resource","meta","tag",C0FTAG,"code")=C0FSITE
