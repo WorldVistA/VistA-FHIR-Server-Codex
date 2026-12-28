@@ -74,6 +74,11 @@ ${domain} {
 		file_server
 	}
 
+	handle_path /demos/fhir-browser/* {
+		root * /var/www/fhir-browser
+		file_server
+	}
+
 	handle_path /demos/federation/* {
 		root * /var/www/rehmp/dist/demos/federation
 		try_files {path} /demo/index.html
